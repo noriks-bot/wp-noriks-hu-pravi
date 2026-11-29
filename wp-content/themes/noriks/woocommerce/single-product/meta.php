@@ -546,7 +546,7 @@ $is_mixed_bundle = has_term( array( 'szettek', 'orto-kezdocsomag', 'orto-starter
 
          <?php elseif( function_exists('noriks_is_type') && noriks_is_type('kneeheat', $current_product_id) ): ?>
 
-                <strong>NORIKS KneeHeat</strong> térdpánt, amely egyetlen kezelésben három terápiát egyesít: akár 42 °C-os meleget, légkompressziót és 60 Hz-es vibrációs masszázst. A meleg kitágítja az ereket és segíti a vér eljutását a mélyebb szövetekbe, a ritmikus kompresszió kiszorítja a felgyűlt folyadékot, a vibráció pedig oldja az ízület körüli merevséget.<br><br>A kezelés 12 percig tart, és egyetlen gombbal indul — alkalmazás, beállítás és kábel nélkül. 3 hőfokozat és 3 vibrációs mód közül választhat, így az intenzitást a napjához és a panaszaihoz igazíthatja.<br><br>A pánt ergonomikus kialakítású, állítható pántokkal rögzül; a bal és a jobb térdre is jó, a csomagban pedig hosszabbító pánt is van nagyobb méretekhez. A bőrrel érintkező anyag puha és légáteresztő.<br><br>A készülék a mellékelt USB-C kábellel tölthető, egy töltés több kezelésre elég. 2 év cseregaranciát kap hozzá.
+                <strong>NORIKS KneeHeat</strong> térdpánt akár 42 °C-os melegítéssel és 60 Hz-es vibrációs masszázzsal.<br><br>A program 12 percig tart, és egyetlen gombbal indul — alkalmazás, beállítás és kábel nélkül. 3 hőfokozat és 3 vibrációs mód közül választhat.<br><br>A pánt ergonomikus kialakítású, állítható pántokkal rögzül; a bal és a jobb térdre is jó, a csomagban pedig hosszabbító pánt is van nagyobb méretekhez. A bőrrel érintkező anyag puha és légáteresztő.<br><br>A készülék a mellékelt USB-C kábellel tölthető, egy töltés több használatra elég. 2 év cseregaranciát kap hozzá.
 
          <?php elseif( function_exists('noriks_is_type') && noriks_is_type('red', $current_product_id) ): ?>
 
@@ -978,7 +978,6 @@ Nincs papírmunka, nincs stressz – néhány kattintással megoldjuk.
         'tradesman' => array( 'noriks-tradesman.pdf', 'NORIKS Tradesman — párnázott munkazokni bolttartó pánttal' ),
         'bowl' => array( 'noriks-bowl.pdf', 'NORIKS Bowl — ortopéd kutyatál 15°-os dőléssel' ),
         'cloud' => array( 'noriks-cloud.pdf', 'NORIKS Cloud — ortopéd térdpárna' ),
-        'kneeheat' => array( 'noriks-kneeheat.pdf', 'NORIKS KneeHeat — térdmelegítés, kompresszió és masszázs' ),
         'mamafit' => array( 'noriks-mamafit.pdf', 'NORIKS MamaFit — szülés utáni kompressziós alsó 360°' ),
         'snug' => array( 'noriks-snug.pdf', 'NORIKS Snug — S alakú egésztest párna' ),
         'hyd' => array( 'noriks-hyd.pdf', 'NORIKS HYD — hidrogénvizes palack PEM elektrolízissel' ),

@@ -2024,32 +2024,16 @@ $red_faq = array(
 $is_kneeheat = ( function_exists('noriks_is_type') && noriks_is_type('kneeheat') );
 $kneeheat_faq = array(
   array(
-    'questioon' => 'Hogyan működik valójában a készülék?',
-    'answer'    => 'Az akár <strong>42 °C-os</strong> meleg kitágítja az ereket és segíti a vér eljutását a mélyebb szövetekbe. A ritmikus légkompresszió kiszorítja a felgyűlt folyadékot és friss vért juttat a szövetbe, a <strong>60 Hz-es</strong> vibráció pedig oldja az ízület körüli merevséget. Mindhárom terápia egyszerre működik.',
-  ),
-  array(
-    'questioon' => 'Milyen panaszokra való?',
-    'answer'    => 'Krónikus, fokozatosan kialakult panaszokra — merev, fájó vagy duzzadt térdre, amely az évekkel és a terheléssel jelentkezik. Friss sérülés, nemrégi műtét vagy keringési zavar esetén előbb konzultáljon orvosával.',
-  ),
-  array(
-    'questioon' => 'Mennyi ideig tart egy kezelés?',
-    'answer'    => '<strong>12 percig.</strong> A készülék egy gombbal indul, és a kezelés végén magától leáll.',
-  ),
-  array(
-    'questioon' => 'Mikor érezhető a különbség?',
-    'answer'    => 'Sokan már az első kezelés után érzik, hogy a térd lazább. Érezhetőbb változás általában <strong>7–14 nap</strong> napi használat után jön.',
+    'questioon' => 'Mennyi ideig tart egy program?',
+    'answer'    => '<strong>12 percig.</strong> A készülék egy gombbal indul, és a program végén magától leáll.',
   ),
   array(
     'questioon' => 'Használhatom mindkét térdemre?',
-    'answer'    => 'Igen. A pánt a bal és a jobb lábra is jó — ha mindkettő panaszos, indítson kezelést mindkettőn.',
-  ),
-  array(
-    'questioon' => 'Miben különbözik a TENS készüléktől vagy a melegítőpárnától?',
-    'answer'    => 'A TENS elfedi a fájdalomjelet, a melegítőpárna pedig csak a felszínt melegíti, és néhány perc alatt kihűl. A KneeHeat tartós meleget, kompressziót és vibrációt egyesít, hogy a mélyebb szövetekre hasson.',
+    'answer'    => 'Igen. A pánt a bal és a jobb lábra is jó.',
   ),
   array(
     'questioon' => 'Kell tölteni?',
-    'answer'    => 'Igen, a készülék vezeték nélküli, és a mellékelt USB-C kábellel tölthető. Egy töltés több kezelésre elég.',
+    'answer'    => 'Igen, a készülék vezeték nélküli, és a mellékelt USB-C kábellel tölthető. Egy töltés több használatra elég.',
   ),
   array(
     'questioon' => 'Minden lábméretre jó?',

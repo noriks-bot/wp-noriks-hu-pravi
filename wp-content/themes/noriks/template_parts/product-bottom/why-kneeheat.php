@@ -1,10 +1,8 @@
 <?php
 /**
- * product-bottom: NORIKS KneeHeat — grijac, kompresija i masaza koljena (orto-kneeheat) — trg HU.
- *
- * Sve sekcije su LIJEVO/DESNO (slika + tekst), po referentnoj stranici
- * (getmendable.com / Knee Triple Therapy Recovery System). Nikad slika na sredini.
- * Recenzije i FAQ renderira zajednicki reviews.php.
+ * product-bottom: NORIKS KneeHeat — grijac i masaza koljena (orto-kneeheat).
+ * Sekcije LIJEVO/DESNO (slika + tekst). Bez zdravstvenih tvrdnji (29. 11. 2026).
+ * Recenzije i FAQ renderira zajednicki dio stranice.
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
@@ -30,7 +28,7 @@ $kh_img = function( $file, $alt ) use ( $kh, $kh_path ) {
 <section class="nkh-sec nkh-light">
   <div class="nkh-wrap">
     <p class="nkh-eyebrow nkh-center">Hogyan működik</p>
-    <h2 class="nkh-h2 nkh-center">Enyhülés 3 egyszerű lépésben</h2>
+    <h2 class="nkh-h2 nkh-center">3 egyszerű lépés</h2>
     <p class="nkh-lead nkh-center">Nincs beállítás, nincs alkalmazás, nincs bonyolult rutin. Felhelyezi, megnyomja a gombot, és folytatja a napját.</p>
     <div class="nkh-steps3">
       <div class="nkh-step3">
@@ -41,62 +39,30 @@ $kh_img = function( $file, $alt ) use ( $kh, $kh_path ) {
         </div>
       </div>
       <div class="nkh-step3">
-        <?php echo $kh_vid( 'kh-step-2.mp4', 'kh-step-2.jpg', 'A kezelés indítása egy gombbal' ); ?>
+        <?php echo $kh_vid( 'kh-step-2.mp4', 'kh-step-2.jpg', 'A program indítása egy gombbal' ); ?>
         <div class="nkh-step3-txt">
           <p class="nkh-step3-h"><span>2</span> Nyomja meg a gombot</p>
-          <p>Egyetlen gomb indítja mindhárom terápiát — meleget, kompressziót és vibrációt — pontosan 12 percre.</p>
+          <p>Egyetlen gomb indítja a melegítést és a vibrációt — pontosan 12 percre.</p>
         </div>
       </div>
       <div class="nkh-step3">
         <?php echo $kh_vid( 'kh-step-3.mp4', 'kh-step-3.jpg', 'A készülék magától dolgozik, amíg pihen' ); ?>
         <div class="nkh-step3-txt">
           <p class="nkh-step3-h"><span>3</span> Folytassa a napját</p>
-          <p>Nézze meg a híreket, igyon egy kávét. A készülék magától dolgozik, és a kezelés végén leáll.</p>
+          <p>Nézze meg a híreket, igyon egy kávét. A készülék magától dolgozik, és a program végén leáll.</p>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 2) Zacaran krug — video -->
-<section class="nkh-sec nkh-white">
-  <div class="nkh-wrap nkh-row">
-    <div class="nkh-media"><?php echo $kh_vid( 'kh-vid-bol.mp4', 'kh-vid-bol.jpg', 'Fájdalom és merevség a térdben' ); ?></div>
-    <div class="nkh-copy">
-      <h2 class="nkh-h2">Törje meg az ördögi kört. A térde készen áll a valódi enyhülésre.</h2>
-      <p>A tompa fájdalom, a merevség felálláskor, az óvatos lépés a lépcső előtt — ezek annak a szövetnek a jelei, amely évek óta csendben éhezik. A válasz nem egy újabb tabletta, hanem a vérkeringés visszaállítása az ízületben.</p>
-      <ul class="nkh-tri">
-        <li><strong>Napi 12 perc:</strong> a keringés visszaállítása és a feszültség oldása, tabletták nélkül.</li>
-        <li><strong>Megújulás és regeneráció:</strong> a meleg tágítja az ereket, a kompresszió kimossa a duzzanatot, a vibráció oldja a merevséget — mindez egy kezelésben.</li>
-        <li><strong>Mozgás számolgatás nélkül:</strong> lépcső tervezés nélkül, guggolás a kertben, unoka a karjában.</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- Osjetite razliku — video desno -->
-<section class="nkh-sec nkh-light">
-  <div class="nkh-wrap nkh-row">
-    <div class="nkh-copy">
-      <h2 class="nkh-h2">Érezze a különbséget: a tartós enyhülés ma kezdődik</h2>
-      <p>Nem rövid nyugalom, hanem észrevehető változás. <strong>A legtöbb felhasználó az első 7–14 napban érez valódi különbséget</strong> rendszeres használat mellett. A reggeli merevség enged, a lépcsőn lefelé menet már nem kell számolgatni.</p>
-      <ul class="nkh-tri">
-        <li><strong>Kevesebb merevség és nyomás:</strong> csökkenti a feszültséget és a duzzanatot, amelyek fenntartják a panaszokat.</li>
-        <li><strong>Jobb keringés:</strong> visszaállítja a véráramlást a térd mélyebb szöveteiben — ott, ahol a probléma valójában keletkezik.</li>
-        <li><strong>Mindez otthon:</strong> terápiás utak és időpontra várás nélkül.</li>
-      </ul>
-    </div>
-    <div class="nkh-media"><?php echo $kh_vid( 'kh-vid-zglob.mp4', 'kh-vid-zglob.jpg', 'A térdízület bemutatása' ); ?></div>
-  </div>
-</section>
-
-<!-- Pametna tehnologija — video lijevo -->
+<!-- 2) Toplina i vibracija — video lijevo -->
 <section class="nkh-sec nkh-white">
   <div class="nkh-wrap nkh-row">
     <div class="nkh-media"><?php echo $kh_vid( 'kh-vid-led.mp4', 'kh-vid-led.jpg', 'Fűtőelemek a pántban' ); ?></div>
-        <div class="nkh-copy">
-      <h2 class="nkh-h2">Okos technológia a mélyebb szövetekhez</h2>
-      <p>Igazítsa a NORIKS KneeHeatet a térdéhez: <strong>3 hőfokozat</strong>, <strong>3 vibrációs mód</strong> és <strong>ciklikus kompresszió</strong>. Kábel nélkül, egy gomb, tizenkét perc.</p>
+    <div class="nkh-copy">
+      <h2 class="nkh-h2">Meleg és vibráció az Ön igényei szerint</h2>
+      <p>Igazítsa a NORIKS KneeHeatet az igényeihez: <strong>3 hőfokozat</strong> és <strong>3 vibrációs mód</strong>. Kábel nélkül, egy gomb, tizenkét perc.</p>
       <ul class="nkh-tri">
         <li><strong>Mindig kéznél:</strong> vezeték nélküli működés és USB-C töltés.</li>
         <li><strong>Hordozható:</strong> könnyű, és befér a táskába — használja bárhol.</li>
@@ -106,69 +72,35 @@ $kh_img = function( $file, $alt ) use ( $kh, $kh_path ) {
   </div>
 </section>
 
-
-<!-- 2) Trostruka metoda — slika desno -->
+<!-- 3) Znacajke uredaja — slika desno -->
 <section class="nkh-sec nkh-light">
   <div class="nkh-wrap nkh-row">
-    <div class="nkh-copy">
-      <h2 class="nkh-h2">Három terápia egy kezelésben</h2>
-      <p>A melegítés, a kompresszió és a vibráció nem egymás után, hanem egyszerre működik — ezért tart egy kezelés csak 12 percig.</p>
-      <ul class="nkh-tri">
-        <li><strong>Akár 42 °C-os meleg</strong> kitágítja az ereket és puhítja az ízület körüli merev szövetet.</li>
-        <li><strong>A légkompresszió</strong> ritmikusan szorít és enged, kiszorítja a felgyűlt folyadékot és friss vért juttat a szövetbe.</li>
-        <li><strong>A 60 Hz-es vibrációs masszázs</strong> oldja a feszültséget és a merevséget, amely „bezárva" tartja a térdet.</li>
-      </ul>
-      <p class="nkh-note">A csak a fájdalomjelet elfedő TENS készülékekkel szemben a KneeHeat a mélyebb szövetekre hat.</p>
-    </div>
-    <div class="nkh-media nkh-graf"><?php echo $kh_img( 'kh-04-metoda.jpg', 'Hármas módszer: meleg, kompresszió és vibráció' ); ?></div>
-  </div>
-</section>
-
-
-<!-- 4) Značajke uređaja — slika desno -->
-<section class="nkh-sec nkh-white">
-  <div class="nkh-wrap nkh-row">
-    <div class="nkh-media nkh-graf"><?php echo $kh_img( 'kh-11-znacajke.jpg', 'A NORIKS KneeHeat jellemzői' ); ?></div>
     <div class="nkh-copy">
       <h2 class="nkh-h2">Viselésre készült, nem a fiókba</h2>
       <p>A kezelőpanel kívül van, kézközelben: <strong>egy érintés a hőfokozatot váltja</strong>, egy másik a vibrációs módot. Nincs menü és nincs alkalmazás, amit a sötétben kellene keresni.</p>
       <p>A pánt két szalaggal zárul, így a szorosságot Ön választja meg — lazábban ülve, szorosabban, ha a lakásban járkál. A készülék a helyén marad, és nem fordul el a lábon.</p>
-      <p class="nkh-strong">Vezeték nélküli, USB-C kábellel tölthető; egy töltés több kezelésre elég, így Önnel tarthat a munkahelyre vagy utazásra.</p>
+      <p class="nkh-strong">Vezeték nélküli, USB-C kábellel tölthető; egy töltés több használatra elég, így Önnel tarthat a munkahelyre vagy utazásra.</p>
     </div>
+    <div class="nkh-media nkh-graf"><?php echo $kh_img( 'kh-11-znacajke.jpg', 'A NORIKS KneeHeat jellemzői' ); ?></div>
   </div>
 </section>
 
-<!-- 5) Što je u paketu — slika lijevo -->
-<section class="nkh-sec nkh-light">
+<!-- 4) Sto je u paketu — slika lijevo -->
+<section class="nkh-sec nkh-white">
   <div class="nkh-wrap nkh-row">
+    <div class="nkh-media nkh-graf"><?php echo $kh_img( 'kh-13-dodaci.jpg', 'A NORIKS KneeHeat csomag tartalma' ); ?></div>
     <div class="nkh-copy">
       <h2 class="nkh-h2">Mit talál a csomagban</h2>
       <ul class="nkh-pack">
-        <li><strong>NORIKS KneeHeat készülék</strong> — pánt melegítéssel, kompresszióval és vibrációval</li>
+        <li><strong>NORIKS KneeHeat készülék</strong> — pánt melegítéssel és vibrációval</li>
         <li><strong>Fonott USB-C kábel</strong> a töltéshez</li>
         <li><strong>Hosszabbító pánt</strong> nagyobb lábméretekhez</li>
         <li><strong>2 év cseregarancia</strong></li>
       </ul>
     </div>
-    <div class="nkh-media nkh-graf"><?php echo $kh_img( 'kh-07-unboxing-h.jpg', 'A NORIKS KneeHeat csomag tartalma' ); ?></div>
   </div>
 </section>
 
-
-<!-- 7) Liječnik — slika desno -->
-<section class="nkh-sec nkh-white">
-  <div class="nkh-wrap nkh-row">
-    <div class="nkh-media nkh-graf"><?php echo $kh_img( 'kh-02-lijecnik.jpg', 'Ortopéd orvos ajánlása' ); ?></div>
-    <div class="nkh-copy">
-      <h2 class="nkh-h2">Mindennapi kényelemre és mozgásra tervezve</h2>
-      <p class="nkh-quote">„Krónikus térdpanaszoknál 45 év felett az éri meg a legjobban, amit az ember minden nap otthon is meg tud csinálni. A meleg, a kompresszió és a vibráció együtt visszaállítja a keringést a szövetekben — és ez az alap, amelyre minden más épül.”</p>
-      <p class="nkh-sign">Dr. Kovács Márton, ortopéd</p>
-    </div>
-  </div>
-</section>
-
-<!-- 8) Dodaci i jamstvo — slika lijevo -->
-<!-- 9) Jamstvo — slika desno -->
 <style>
 .nkh-sec { padding: 46px 0; }
 .nkh-light { background: #f3f0ea; color: #1f2a37; }
