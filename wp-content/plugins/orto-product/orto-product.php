@@ -2267,7 +2267,7 @@ function gck_render_bundle_selector() {
                     <?php endfor; ?>
                     <?php // NORIKS ShapeShorts (Dejan 30.11.2026): pod izbirnikom velikosti napis, kaj pomenijo cm (obseg boka).
                     if ( $gck_pass['group'] === null && has_term( 'orto-shapeshorts', 'product_cat', $product_id ) ) : ?>
-                        <div class="gck-obseg-hint" style="font-size: 13px; line-height: 1.3; color: #555; margin: 6px 0 2px;"><strong>A méret melletti számok (pl. 64 – 76 cm) = csípőbőség cm-ben.</strong> Mérje meg mérőszalaggal a csípőjét a legszélesebb ponton, és azt a méretet válassza, amelynek tartományába a mért érték esik. Példa: 80 cm-es csípő → M-L.</div>
+                        <div class="gck-obseg-hint" style="font-size: 13px; line-height: 1.3; color: #555; margin: 6px 0 2px;"><strong>A méret melletti számok = csípőbőség cm-ben.</strong> Mérje meg a csípőjét a legszélesebb ponton, és válassza azt a méretet, amelynek tartományába esik. Pl. 80 cm → M-L.</div>
                     <?php endif; ?>
                     <?php endforeach; ?>
                     <?php endif; /* $gck_shgifts vs SHBOX/normal render */ ?>
