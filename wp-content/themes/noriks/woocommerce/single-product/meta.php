@@ -1065,6 +1065,8 @@ Nincs papírmunka, nincs stressz – néhány kattintással megoldjuk.
         'snug' => array( 'noriks-snug.pdf', 'NORIKS Snug — S alakú egésztest párna' ),
         'hyd' => array( 'noriks-hyd.pdf', 'NORIKS HYD — hidrogénvizes palack PEM elektrolízissel' ),
         'winecooler' => array( 'noriks-winecooler.pdf', 'NORIKS WineCooler — borhűtő rúd kiöntővel' ),
+        'shiftclog' => array( 'noriks-shiftclog.pdf', 'NORIKS ShiftClog — munkaklumpa puha talppal' ),
+        'shapeshorts' => array( 'noriks-shapeshorts.pdf', 'NORIKS ShapeShorts — magas derekú férfi kompressziós rövidnadrág' ),
     );
     $noriks_manual = null;
     if ( function_exists('noriks_is_type') ) {
