@@ -224,6 +224,23 @@ $is_mixed_bundle = has_term( array( 'szettek', 'orto-kezdocsomag', 'orto-starter
 <!-- my thre icons content -->
 
 
+<?php if ( function_exists('noriks_is_type') && noriks_is_type('shiftclog', $current_product_id) ) : // ShiftClog: ikone klomp namesto ikon oblacil (pristajanje/zracnost), kot HR
+  $nsc_ik = get_template_directory_uri() . '/img/shiftclog/'; ?>
+<div class="features">
+    <div class="feature-card">
+      <img src="<?php echo esc_url( $nsc_ik . 'ikona-1.svg' ); ?>" alt="">
+      <p>Puha talp</p>
+    </div>
+    <div class="feature-card">
+      <img src="<?php echo esc_url( $nsc_ik . 'ikona-2.svg' ); ?>" alt="">
+      <p>Széles orr</p>
+    </div>
+    <div class="feature-card">
+      <img src="<?php echo esc_url( $nsc_ik . 'ikona-3.svg' ); ?>" alt="">
+      <p>Csúszásgátló talp</p>
+    </div>
+  </div>
+<?php else : ?>
 <div class="features">
     <div class="feature-card">
       <img src="<?php echo get_field("singlepp_icon_img1","option"); ?>" alt="Perfect Fit">
@@ -238,6 +255,7 @@ $is_mixed_bundle = has_term( array( 'szettek', 'orto-kezdocsomag', 'orto-starter
        <p><?php echo get_field("singlepp_icon_t3","option"); ?></p>
     </div>
   </div>
+<?php endif; // shiftclog ?>
 
 
 <style>
@@ -520,6 +538,10 @@ $is_mixed_bundle = has_term( array( 'szettek', 'orto-kezdocsomag', 'orto-starter
 
                 A <strong>NORIKS Slim</strong> magas derekú alakformáló bugyi. A széles pánt keresztben fut át a hason, és folytatódik a csípőn és a háton, így a kompresszió az egész derék körül oszlik el, nem egyetlen vonalba szorítva.<br><br>A has lesimul, a derék keskenyebbnek látszik, a ruha pedig egyenesebben áll — nincs redő a nadrág fölött, és nem rajzolódik ki perem a ruha alatt.<br><br>A kötés vékony, puha és szellős, rugalmas hálós betétekkel és pamut betéttel. A bugyi nem gördül le és nem csúszik napközben, így reggel felveszi, és estig megfeledkezik róla.<br><br>Hat színben (fekete, bézs, sötétkék, lila, fukszia és szilva) és XS-től 5XL-ig kapható. A méretet a derékbőség alapján válassza; ha két méret között van, válassza a nagyobbat.
 
+         <?php elseif( function_exists('noriks_is_type') && noriks_is_type('shiftclog', $current_product_id) ): ?>
+
+                <?php global $product; $noriks_p = ( $product instanceof WC_Product ) ? $product : wc_get_product( get_the_ID() ); echo $noriks_p ? wp_kses_post( wpautop( $noriks_p->get_description() ) ) : ''; ?>
+
          <?php elseif( function_exists('noriks_is_type') && noriks_is_type('tradesman', $current_product_id) ): ?>
 
                 A NORIKS Tradesman vastag bambusz munkazokni mindenkinek, aki egész nap munkabakancsban áll és jár – építkezésen, raktárban, műhelyben vagy télen a szabadban. A puha párnázás tompít minden lépést a betonon és a fagyos talajon, a megerősített sarok és orr kibírja a merev bakancsot, a boltozatpánt és a dupla mandzsetta pedig egész műszakban a helyén tartja a zoknit.<br><br><strong>Összetétel:</strong> 56 % bambusz liocell, 38 % nejlon, 6 % elasztán – természetesen ellenáll a kellemetlen szagoknak, elvezeti a nedvességet, és nagyon puha a bőrön. <strong>Kialakítás:</strong> 360°-os bokatámasz, boltozatpánt, párnázás, hálós szellőzés, dupla mandzsetta húzófüllel, megerősített sarok. Magasság: klasszikus, kb. 18 cm a saroktól a peremig.<br><br><strong>Méretek (EU cipőméret):</strong> 39–42, 43–45, 46–49. Szín: fekete. <strong>Ápolás:</strong> mossa hidegen, szárítsa levegőn.<br><br>A NORIKS-nál 30 napja van a pénz visszakérésére, 25.000 Ft felett ingyenes a szállítás, és utánvéttel fizethet.
@@ -752,6 +774,34 @@ A NORIKS boxeralsók 95% modál és 5% elasztán prémium keverékéből készü
             <p style="margin:14px 0 0;line-height:1.6;"><strong>Hogyan mérjen:</strong> tekerje a mérőszalagot a törzs legkeskenyebb része köré, kicsivel a köldök fölött. A szalag legyen vízszintes és simuljon, de ne szorítson.</p>
           </div>
 
+    <?php elseif( function_exists('noriks_is_type') && noriks_is_type('shiftclog', $current_product_id) ): ?>
+
+          <div class="noriks-size">
+            <p style="margin:0 0 14px;line-height:1.6;">A méretet a <strong>cipőmérete (EU)</strong> alapján válassza ki. A klumpa uniszex.</p>
+            <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;">
+            <table style="width:100%;border-collapse:collapse;font-size:14px;">
+              <thead>
+                <tr style="background:#a9683f;color:#fff;">
+                  <th style="padding:9px 8px;text-align:left;">Méret</th>
+                  <th style="padding:9px 8px;text-align:left;">Cipőméret (EU)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <?php foreach ( noriks_shiftclog_sizes() as $i => $r ) :
+                  $bg = ( $i % 2 ) ? '#fdf8f5' : '#fff'; ?>
+                  <tr style="background:<?php echo $bg; ?>;border-bottom:1px solid #eee;">
+                    <?php foreach ( $r as $j => $c ) : ?>
+                    <td style="padding:9px 8px;<?php echo $j ? '' : 'font-weight:700;white-space:nowrap;'; ?>"><?php echo esc_html( $c ); ?></td>
+                    <?php endforeach; ?>
+                  </tr>
+                <?php endforeach; ?>
+              </tbody>
+            </table>
+            </div>
+            <p style="margin:12px 0 0;line-height:1.6;">Két méret között van? Válassza a nagyobbat.</p>
+            <p style="margin:14px 0 0;line-height:1.6;">Ha a méret nem megfelelő, 30 napja van a visszaküldésre vagy cserére.</p>
+          </div>
+
     <?php elseif( function_exists('noriks_is_type') && noriks_is_type('tradesman', $current_product_id) ): ?>
 
           <div class="noriks-size">
@@ -869,7 +919,7 @@ A NORIKS boxeralsók 95% modál és 5% elasztán prémium keverékéből készü
 
 
     <!-- 3 - savjeti za pranje--> <!-- skriveno na kidsnest -->
-    <?php if ( ( ! ( function_exists('noriks_is_type') && noriks_is_type('kidsnest', $current_product_id) )  && ! ( function_exists('noriks_is_type') && noriks_is_type('kneefix', $current_product_id) || noriks_is_type('controlpro', $current_product_id) ) ) && ! ( function_exists('noriks_is_type') && noriks_is_type('tradesman', $current_product_id) ) ) : ?>
+    <?php if ( ( ! ( function_exists('noriks_is_type') && noriks_is_type('kidsnest', $current_product_id) )  && ! ( function_exists('noriks_is_type') && noriks_is_type('kneefix', $current_product_id) || noriks_is_type('controlpro', $current_product_id) ) ) && ! ( function_exists('noriks_is_type') && noriks_is_type('tradesman', $current_product_id) ) && ! ( function_exists('noriks_is_type') && noriks_is_type('shiftclog', $current_product_id) ) ) : ?>
     <div class="accordion-item">
       <div class="accordion-header" onclick="toggleAccordion(this)">
         <h3><?php echo get_field("singlepp_acc_h_2","options"); ?></h3>

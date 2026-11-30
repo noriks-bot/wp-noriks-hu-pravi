@@ -49,6 +49,8 @@ if ( function_exists( 'noriks_is_type' ) ) {
         get_template_part( 'template_parts/product-bottom/why-slabproof' );
     } elseif ( noriks_is_type( 'tradesman' ) ) {
         get_template_part( 'template_parts/product-bottom/why-tradesman' );
+    } elseif ( noriks_is_type( 'shiftclog' ) ) {
+        get_template_part( 'template_parts/product-bottom/why-shiftclog' );
     } elseif ( noriks_is_type( 'slim' ) ) {
         get_template_part( 'template_parts/product-bottom/why-slim' );
     }
@@ -364,7 +366,7 @@ $knv = get_template_directory_uri() . '/img/kompresijske-videos/';
         <div style="background: #f9f9f9;padding: 0;padding-left: 10px; padding-right: 10px;" class="comparison-intro comparison-intro-gray ">
             <!--<h4 style="" class="highlight"><?php echo get_field("singlepp_content_standard_reviews_t1","options"); ?></h4>-->
             <h1 style="color:black; margin-bottom: 4px;">
-            <?php if ( function_exists('noriks_is_type') && noriks_is_type('slim') ): ?>Nem csak Ön keres sima vonalat a ruha alatt.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ): ?>Nem csak Ön várja, hogy egy egész műszak után végre kivehesse a lábát a munkabakancsból.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slabproof') ): ?>Nem csak Önnek ég a lába egy talpon töltött műszak után.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('norikshers') ): ?>
+            <?php if ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') ): ?>Nem Ön az egyetlen, akinek egy hosszú műszak után ég a lába.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slim') ): ?>Nem csak Ön keres sima vonalat a ruha alatt.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ): ?>Nem csak Ön várja, hogy egy egész műszak után végre kivehesse a lábát a munkabakancsból.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slabproof') ): ?>Nem csak Önnek ég a lába egy talpon töltött műszak után.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('norikshers') ): ?>
             
             Nem csak te keresed a ráncmentes, sima bőrt.
             <?php elseif ( function_exists('noriks_is_type') && noriks_is_type('bokserice') ): ?>
@@ -402,7 +404,7 @@ $knv = get_template_directory_uri() . '/img/kompresijske-videos/';
                 Nem vagy egyedül a tökéletes boxeralsó keresésében.
             <?php endif; ?>
             </h1>
-            <p class="note" style="color: black; margin-top: 0px; margin-bottom: 5px;"><?php if ( function_exists('noriks_is_type') && noriks_is_type('slim') ): ?>Nők ezrei hordják már a NORIKS Slimet – alakformáló fehérneműt, amely lesimítja a vonalat, és a helyén marad.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ): ?>Szakik ezrei dolgoznak már NORIKS Tradesman zokniban – puha párnázás, megerősített sarok és boltozatpánt.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slabproof') ): ?>Szakik ezrei dolgoznak már NORIKS SlabProof zokniban – zónás párnázás ott, ahol a lépés a legerősebben üt, megerősített sarok és orr, és száraz láb az egész műszak alatt.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('norikshers') ): ?>Több ezer nő használja már a NORIKS HERS szilikonos kollagén tapaszokat a simább, feszesebb bőrért.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('bokserice') ): ?>Több ezer férfi hordja már a NORIKS boxert – kényelem, ami egész nap kitart.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('fisiorest') ): ?>Emberek ezrei használják már a NORIKS NeckRelaxet a kisebb nyakfájdalomért és feszültségért – trakció, rezgés és meleg egy eszközben.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('bunion') ): ?>Emberek ezrei használják már a NORIKS bütyökkorrigálót a kisebb fájdalomért és a nagylábujj helyesebb tartásáért – otthon, tévénézés vagy alvás közben.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('ortopas') ): ?>Emberek ezrei viselik már a NORIKS ortopédiai hátövet a kisebb fájdalomért és stabilabb hátért – munka közben, teheremelésnél és hosszú ülés során.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kompresijske-nogavice') ): ?>Több ezer férfi hordja már a NORIKS kompressziós zoknit a könnyebb, pihentebb lábakért – munkában, utazás közben és edzésen.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('leakboxers') ): ?>Több ezer férfi hordja már a NORIKS nedvszívó boxeralsót a szárazságért és az önbizalomért – betétek és pelenkák nélkül.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kompresijske-majice') ): ?>Több ezer férfi hordja már a NORIKS kompressziós pólót a kisimított hasért, a jobb testtartásért és a több önbizalomért.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('ortopedski-jastuk') ): ?>Vásárlók ezrei használják már a NORIKS ErgoSit ortopéd ülőpárnát a farokcsont-, hát- és csípőfájdalom nélküli ülésért – az autóban, az irodában és otthon.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kidsnest') ): ?>Több ezer szülő cserélte már le a hagyományos párnát a NORIKS KidsNestre – csendesebb éjszakák, orron át légzés és valóban pihentető alvás.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('winecooler') ): ?>Emberek ezrei hűtik már a borukat a NORIKS WineCoolerrel – rozsdamentes acél hűtőrúd kiöntővel, jeges vödör és felvizezett bor nélkül.<?php else: ?><?php echo get_field("singlepp_content_standard_reviews_t3","options"); ?><?php endif; ?></p>
+            <p class="note" style="color: black; margin-top: 0px; margin-bottom: 5px;"><?php if ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') ): ?>Már vásárlók ezrei hordják a NORIKS ShiftClog klumpát – könnyű, puha talpú és elöl széles.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slim') ): ?>Nők ezrei hordják már a NORIKS Slimet – alakformáló fehérneműt, amely lesimítja a vonalat, és a helyén marad.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ): ?>Szakik ezrei dolgoznak már NORIKS Tradesman zokniban – puha párnázás, megerősített sarok és boltozatpánt.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slabproof') ): ?>Szakik ezrei dolgoznak már NORIKS SlabProof zokniban – zónás párnázás ott, ahol a lépés a legerősebben üt, megerősített sarok és orr, és száraz láb az egész műszak alatt.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('norikshers') ): ?>Több ezer nő használja már a NORIKS HERS szilikonos kollagén tapaszokat a simább, feszesebb bőrért.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('bokserice') ): ?>Több ezer férfi hordja már a NORIKS boxert – kényelem, ami egész nap kitart.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('fisiorest') ): ?>Emberek ezrei használják már a NORIKS NeckRelaxet a kisebb nyakfájdalomért és feszültségért – trakció, rezgés és meleg egy eszközben.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('bunion') ): ?>Emberek ezrei használják már a NORIKS bütyökkorrigálót a kisebb fájdalomért és a nagylábujj helyesebb tartásáért – otthon, tévénézés vagy alvás közben.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('ortopas') ): ?>Emberek ezrei viselik már a NORIKS ortopédiai hátövet a kisebb fájdalomért és stabilabb hátért – munka közben, teheremelésnél és hosszú ülés során.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kompresijske-nogavice') ): ?>Több ezer férfi hordja már a NORIKS kompressziós zoknit a könnyebb, pihentebb lábakért – munkában, utazás közben és edzésen.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('leakboxers') ): ?>Több ezer férfi hordja már a NORIKS nedvszívó boxeralsót a szárazságért és az önbizalomért – betétek és pelenkák nélkül.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kompresijske-majice') ): ?>Több ezer férfi hordja már a NORIKS kompressziós pólót a kisimított hasért, a jobb testtartásért és a több önbizalomért.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('ortopedski-jastuk') ): ?>Vásárlók ezrei használják már a NORIKS ErgoSit ortopéd ülőpárnát a farokcsont-, hát- és csípőfájdalom nélküli ülésért – az autóban, az irodában és otthon.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kidsnest') ): ?>Több ezer szülő cserélte már le a hagyományos párnát a NORIKS KidsNestre – csendesebb éjszakák, orron át légzés és valóban pihentető alvás.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('winecooler') ): ?>Emberek ezrei hűtik már a borukat a NORIKS WineCoolerrel – rozsdamentes acél hűtőrúd kiöntővel, jeges vödör és felvizezett bor nélkül.<?php else: ?><?php echo get_field("singlepp_content_standard_reviews_t3","options"); ?><?php endif; ?></p>
         </div>
     </section>
 </div>
@@ -502,6 +504,7 @@ $rv_fallback_title = $is_kneefix_page ? 'NORIKS KneeFix térdrögzítő'
   if ( function_exists('noriks_is_type') && noriks_is_type('kneeheat') ) { $rv_fallback_title = 'NORIKS KneeHeat térdmelegítő és masszírozó'; }
   if ( function_exists('noriks_is_type') && noriks_is_type('slabproof') ) { $rv_fallback_title = 'NORIKS SlabProof™ munkazokni'; }
   if ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ) { $rv_fallback_title = 'NORIKS Tradesman munkazokni'; }
+  if ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') ) { $rv_fallback_title = 'NORIKS ShiftClog | Munkaklumpa puha talppal'; }
   if ( function_exists('noriks_is_type') && noriks_is_type('slim') ) { $rv_fallback_title = 'NORIKS Slim alakformáló bugyi'; }
 
 // Include review pools (own pool per product group)
@@ -525,6 +528,8 @@ if ( function_exists('noriks_is_type') && noriks_is_type('snug') ) {
   include get_stylesheet_directory() . '/auto_reviews/HU_slabproof.php';
 } elseif ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ) {
   include get_stylesheet_directory() . '/auto_reviews/HU_tradesman.php';
+} elseif ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') ) {
+  include get_stylesheet_directory() . '/auto_reviews/HU_shiftclog.php';
 } elseif ( function_exists('noriks_is_type') && noriks_is_type('slim') ) {
   include get_stylesheet_directory() . '/auto_reviews/HU_slim.php';
 } else
@@ -959,6 +964,7 @@ $noriks_no_photos = function_exists('noriks_is_type') && (
         noriks_is_type('kneeheat') ||
         noriks_is_type('slabproof') ||
         noriks_is_type('tradesman') ||
+        noriks_is_type('shiftclog') ||
         noriks_is_type('slim')
   );
   // MAJICE i BOKSERICE: recenzije BEZ fotografija - isti uvjet kao nove why sekcije.
@@ -974,7 +980,7 @@ $noriks_no_photos = function_exists('noriks_is_type') && (
   // Izdelki z lastnim imenom v karticah mnenj ne smejo dobiti nakljucnega izdelka iz kataloga.
   $rv_own_name = ( function_exists('noriks_is_type') && (
       noriks_is_type('cloud') || noriks_is_type('cloath') || noriks_is_type('hyd') || noriks_is_type('snug')
-   || noriks_is_type('kompwom') || ( noriks_is_type('bowl') || noriks_is_type('winecooler') || noriks_is_type('mamabelt') ) || noriks_is_type('pal') || noriks_is_type('red') || noriks_is_type('kneeheat') || noriks_is_type('slabproof') || noriks_is_type('tradesman') || noriks_is_type('slim')
+   || noriks_is_type('kompwom') || ( noriks_is_type('bowl') || noriks_is_type('winecooler') || noriks_is_type('mamabelt') ) || noriks_is_type('pal') || noriks_is_type('red') || noriks_is_type('kneeheat') || noriks_is_type('slabproof') || noriks_is_type('tradesman') || noriks_is_type('shiftclog') || noriks_is_type('slim')
    || noriks_is_type('controlpro') || noriks_is_type('kidsnest') || noriks_is_type('ortopedski-jastuk')
    || noriks_is_type('bunion') || noriks_is_type('fisiorest') || noriks_is_type('ortopas')
    || noriks_is_type('norikshers') || noriks_is_type('kompresijske-nogavice') ) );
@@ -1887,6 +1893,26 @@ $slim_faq = array(
     'answer'    => 'Igen, <strong>30 napja</strong> van a pénz visszakérésére vagy a méret cseréjére. Elég egy e-mail, űrlapok nélkül.'),
 );
 
+$is_shiftclog = ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') );
+$shiftclog_faq = array(
+  array('questioon' => 'Kinek ajánljuk a NORIKS ShiftClog klumpát?',
+    'answer'    => 'Mindenkinek, aki egész nap talpon van – ápolóknak, gondozóknak, szakácsoknak, pincéreknek, eladóknak –, de otthoni viseletre, kertbe és sétához is. A klumpa unisex.'),
+  array('questioon' => 'Melyik méretet válasszam?',
+    'answer'    => 'Az Ön cipőmérete (EU) szerint: XS 36–37, S 38–39, M 40–41, L 42–43, XL 44–45, 2XL 46–47. Két méret között van? Válassza a nagyobbat.'),
+  array('questioon' => 'Kényelmes hosszú műszakokban is?',
+    'answer'    => 'Igen. A vastag, puha talp és a párnázott sarok tompít minden lépést, és olyan könnyű, hogy egy egész napos talpon állás után sem érzi.'),
+  array('questioon' => 'Van elég hely a lábujjaknak?',
+    'answer'    => 'Igen. Az elülső rész széles, így a lábujjak természetesen szétterülhetnek – a klumpa nem szorítja és nem nyomja a lábat.'),
+  array('questioon' => 'Csúszik?',
+    'answer'    => 'Nem. A talp csúszásgátló mintázatú – kórházi és konyhai csempére, de nedves kültéri utakra is.'),
+  array('questioon' => 'Hogyan tisztítható?',
+    'answer'    => 'Egyszerűen törölje át nedves ruhával, vagy öblítse le vízzel. Gyorsan szárad, és könnyen tisztán tartható.'),
+  array('questioon' => 'Milyen színekben kapható?',
+    'answer'    => 'Fekete, bézs és krém. Több párat is rendelhet különböző színekben.'),
+  array('questioon' => 'Visszaküldhetem vagy kicserélhetem?',
+    'answer'    => 'Igen. 30 napig visszakérheti a pénzét. 25.000 Ft feletti rendelésnél a szállítás ingyenes, és utánvéttel fizet, amikor megérkezik a csomag.'),
+);
+
 $is_tradesman = ( function_exists('noriks_is_type') && noriks_is_type('tradesman') );
 $tradesman_faq = array(
   array('questioon' => 'Miből készül?',
@@ -2092,10 +2118,11 @@ $mamabelt_faq = array(
     'answer'    => '30 napja van a pénz visszakérésére. 25.000 Ft feletti rendelésnél ingyenes a szállítás, és utánvéttel fizet, amikor a csomag megérkezik.'),
 );
 
-$faq_pick = function( $title, $list ) use ( $is_mamabelt, $mamabelt_faq, $is_winecooler, $winecooler_faq, $is_slim, $slim_faq, $is_tradesman, $tradesman_faq, $is_slabproof, $slabproof_faq, $is_bowl, $bowl_faq, $is_snug, $snug_faq, $is_kompwom, $kompwom_faq, $is_pal, $pal_faq, $is_red, $red_faq, $is_kneeheat, $kneeheat_faq, $is_hyd_faq, $hyd_faq, $is_cloud_faq, $cloud_faq, $is_cloath_faq, $cloath_faq, $is_controlpro_faq, $controlpro_faq, $is_knc, $knc_faq, $is_bunion_page, $bunion_faq, $is_ortopas_page, $ortopas_faq, $is_fisiorest_page, $fisiorest_faq, $is_norikshers_page, $norikshers_faq, $is_leakboxers, $leakboxers_faq, $is_kompmajice, $kompmajice_faq, $is_kidsnest, $kidsnest_faq, $is_jastuk, $jastuk_faq, $is_kneefix_faq, $kneefix_faq ) {
+$faq_pick = function( $title, $list ) use ( $is_shiftclog, $shiftclog_faq, $is_mamabelt, $mamabelt_faq, $is_winecooler, $winecooler_faq, $is_slim, $slim_faq, $is_tradesman, $tradesman_faq, $is_slabproof, $slabproof_faq, $is_bowl, $bowl_faq, $is_snug, $snug_faq, $is_kompwom, $kompwom_faq, $is_pal, $pal_faq, $is_red, $red_faq, $is_kneeheat, $kneeheat_faq, $is_hyd_faq, $hyd_faq, $is_cloud_faq, $cloud_faq, $is_cloath_faq, $cloath_faq, $is_controlpro_faq, $controlpro_faq, $is_knc, $knc_faq, $is_bunion_page, $bunion_faq, $is_ortopas_page, $ortopas_faq, $is_fisiorest_page, $fisiorest_faq, $is_norikshers_page, $norikshers_faq, $is_leakboxers, $leakboxers_faq, $is_kompmajice, $kompmajice_faq, $is_kidsnest, $kidsnest_faq, $is_jastuk, $jastuk_faq, $is_kneefix_faq, $kneefix_faq ) {
   $is_info = ( stripos( (string) $title, 'Termék Információ' ) !== false );
   if ( $is_snug && $is_info ) { return $snug_faq; }
   if ( $is_kompwom && $is_info ) { return $kompwom_faq; }
+  if ( $is_shiftclog && $is_info ) { return $shiftclog_faq; }
   if ( $is_tradesman && $is_info ) { return $tradesman_faq; }
   if ( $is_slim && $is_info ) { return $slim_faq; }
   if ( $is_slabproof && $is_info ) { return $slabproof_faq; }
