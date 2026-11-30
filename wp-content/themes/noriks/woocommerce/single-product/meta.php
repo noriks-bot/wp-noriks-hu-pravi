@@ -538,6 +538,10 @@ $is_mixed_bundle = has_term( array( 'szettek', 'orto-kezdocsomag', 'orto-starter
 
                 A <strong>NORIKS Slim</strong> magas derekú alakformáló bugyi. A széles pánt keresztben fut át a hason, és folytatódik a csípőn és a háton, így a kompresszió az egész derék körül oszlik el, nem egyetlen vonalba szorítva.<br><br>A has lesimul, a derék keskenyebbnek látszik, a ruha pedig egyenesebben áll — nincs redő a nadrág fölött, és nem rajzolódik ki perem a ruha alatt.<br><br>A kötés vékony, puha és szellős, rugalmas hálós betétekkel és pamut betéttel. A bugyi nem gördül le és nem csúszik napközben, így reggel felveszi, és estig megfeledkezik róla.<br><br>Hat színben (fekete, bézs, sötétkék, lila, fukszia és szilva) és XS-től 5XL-ig kapható. A méretet a derékbőség alapján válassza; ha két méret között van, válassza a nagyobbat.
 
+         <?php elseif( function_exists('noriks_is_type') && noriks_is_type('shapeshorts', $current_product_id) ): ?>
+
+                <?php global $product; $noriks_p = ( $product instanceof WC_Product ) ? $product : wc_get_product( get_the_ID() ); echo $noriks_p ? wp_kses_post( wpautop( $noriks_p->get_description() ) ) : ''; ?>
+
          <?php elseif( function_exists('noriks_is_type') && noriks_is_type('shiftclog', $current_product_id) ): ?>
 
                 <?php global $product; $noriks_p = ( $product instanceof WC_Product ) ? $product : wc_get_product( get_the_ID() ); echo $noriks_p ? wp_kses_post( wpautop( $noriks_p->get_description() ) ) : ''; ?>
@@ -774,6 +778,34 @@ A NORIKS boxeralsók 95% modál és 5% elasztán prémium keverékéből készü
             <p style="margin:14px 0 0;line-height:1.6;"><strong>Hogyan mérjen:</strong> tekerje a mérőszalagot a törzs legkeskenyebb része köré, kicsivel a köldök fölött. A szalag legyen vízszintes és simuljon, de ne szorítson.</p>
           </div>
 
+    <?php elseif( function_exists('noriks_is_type') && noriks_is_type('shapeshorts', $current_product_id) ): ?>
+
+          <div class="noriks-size">
+            <p style="margin:0 0 14px;line-height:1.6;">Mérje meg a <strong>derékbőségét</strong> (a köldök magasságában), és válasszon méretet a táblázat szerint.</p>
+            <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;">
+            <table style="width:100%;border-collapse:collapse;font-size:14px;">
+              <thead>
+                <tr style="background:#a9683f;color:#fff;">
+                  <th style="padding:9px 8px;text-align:left;">Méret</th>
+                  <th style="padding:9px 8px;text-align:left;">Derékbőség</th>
+                </tr>
+              </thead>
+              <tbody>
+                <?php foreach ( noriks_shapeshorts_sizes() as $i => $r ) :
+                  $bg = ( $i % 2 ) ? '#fdf8f5' : '#fff'; ?>
+                  <tr style="background:<?php echo $bg; ?>;border-bottom:1px solid #eee;">
+                    <?php foreach ( $r as $j => $c ) : ?>
+                    <td style="padding:9px 8px;<?php echo $j ? '' : 'font-weight:700;white-space:nowrap;'; ?>"><?php echo esc_html( $c ); ?></td>
+                    <?php endforeach; ?>
+                  </tr>
+                <?php endforeach; ?>
+              </tbody>
+            </table>
+            </div>
+            <p style="margin:12px 0 0;line-height:1.6;">Két méret között van? Válassza a nagyobbat.</p>
+            <p style="margin:14px 0 0;line-height:1.6;">Ha a méret nem megfelelő, 30 napja van a visszaküldésre vagy cserére.</p>
+          </div>
+
     <?php elseif( function_exists('noriks_is_type') && noriks_is_type('shiftclog', $current_product_id) ): ?>
 
           <div class="noriks-size">
@@ -919,7 +951,7 @@ A NORIKS boxeralsók 95% modál és 5% elasztán prémium keverékéből készü
 
 
     <!-- 3 - savjeti za pranje--> <!-- skriveno na kidsnest -->
-    <?php if ( ( ! ( function_exists('noriks_is_type') && noriks_is_type('kidsnest', $current_product_id) )  && ! ( function_exists('noriks_is_type') && noriks_is_type('kneefix', $current_product_id) || noriks_is_type('controlpro', $current_product_id) ) ) && ! ( function_exists('noriks_is_type') && noriks_is_type('tradesman', $current_product_id) ) && ! ( function_exists('noriks_is_type') && noriks_is_type('shiftclog', $current_product_id) ) ) : ?>
+    <?php if ( ( ! ( function_exists('noriks_is_type') && noriks_is_type('kidsnest', $current_product_id) )  && ! ( function_exists('noriks_is_type') && noriks_is_type('kneefix', $current_product_id) || noriks_is_type('controlpro', $current_product_id) ) ) && ! ( function_exists('noriks_is_type') && noriks_is_type('tradesman', $current_product_id) ) && ! ( function_exists('noriks_is_type') && noriks_is_type('shiftclog', $current_product_id) ) && ! ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts', $current_product_id) ) ) : ?>
     <div class="accordion-item">
       <div class="accordion-header" onclick="toggleAccordion(this)">
         <h3><?php echo get_field("singlepp_acc_h_2","options"); ?></h3>
