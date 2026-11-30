@@ -130,6 +130,12 @@ function noriks_manuals_list() {
             'sub'   => 'Oldalt alváshoz: egy vonalban tartja a térdeket és a csípőt, állítható pánttal, amely egész éjjel a helyén tartja.',
         ),
         array(
+            'file'  => 'noriks-kneeheat.pdf',
+            'sku'   => 'NORIKS-KNEEHEAT',
+            'title' => 'NORIKS KneeHeat — térdmelegítés, kompresszió és masszázs',
+            'sub'   => 'Három kezelés egy ülésben: hő akár 42 °C-ig, légkompresszió és 60 Hz-es vibráció. A kezelés 12 percig tart.',
+        ),
+        array(
             'file'  => 'noriks-mamafit.pdf',
             'sku'   => 'NORIKS-SLIM-2',
             'title' => 'NORIKS MamaFit — szülés utáni kompressziós alsó 360°',
