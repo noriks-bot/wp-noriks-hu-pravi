@@ -24,12 +24,12 @@ $nss = get_template_directory_uri() . '/img/shapeshorts/';
 
 <section class="fis-experts"><div class="fis-wrap fis-exp-grid"><div class="fis-exp-quote"><h2 class="fis-h2">Kompresszió ott, ahol kell</h2>
 <p>A merevített, rugalmas magas derék tartja a hasat és a derekat, a szabás pedig <strong>emeli a feneket és tartja a combot</strong>. A ruha egyenesebben áll, te pedig rendezettebben nézel ki – kellemetlen szorítás nélkül.</p>
-<p>✔ Laposabb has, rendezettebb derék<br>✔ Elöl nyitható<br>✔ Fekete és fehér, 5 méret</p>
-<p class="fis-exp-author"><strong>Nézd meg közelről</strong><br>Szabás, derék és színek.</p></div>
+<p>✔ Laposabb has, rendezettebb derék<br>✔ Elöl nyitható<br>✔ Fekete szín, 7 méret: S–4XL</p>
+<p class="fis-exp-author"><strong>Nézd meg közelről</strong><br>Szabás, derék és anyag.</p></div>
 <div class="fis-exp-cards">
 <div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-product.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Magas derék</div><div class="fis-exp-role">Merevítők, nem gyűrődik</div></div></div>
 <div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-fabric.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Rugalmas anyag</div><div class="fis-exp-role">Követi a mozgást</div></div></div>
-<div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-colors.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Fekete és fehér</div><div class="fis-exp-role">Sötét és világos ruhákhoz</div></div></div>
+<div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-hero.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Fekete szín</div><div class="fis-exp-role">Nem látszik a ruha alatt</div></div></div>
 </div></div></section>
 
 <section class="fis-thermo"><div class="fis-wrap"><p class="fis-eyebrow">Minden ruhához</p><h2 class="fis-h2 fis-center">Galléros póló alatt, irodában és öltönyben</h2><div class="fis-thermo-grid">
@@ -45,9 +45,9 @@ $nss = get_template_directory_uri() . '/img/shapeshorts/';
 <div class="fis-upg-card"><img class="fis-upg-ico" alt="" src="<?php echo esc_url( $nss . 'ikona-4.svg' ); ?>"><div class="fis-upg-title">Elöl nyitható</div><p class="fis-upg-text">Praktikus egész nap.</p></div>
 </div></div></section>
 
-<section class="fis-eng"><div class="fis-wrap fis-row2"><div class="fis-row2-copy"><h2 class="fis-h2">Egyszerű ápolás</h2><p>Mosd gépben hidegen, fehérítő és öblítő nélkül. Levegőn szárítsd – így az anyag tovább megtartja a kompressziót.</p></div><div class="fis-row2-media nk-media nk-wide"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-dry.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video></div></div></section>
+<section class="fis-eng"><div class="fis-wrap fis-row2"><div class="fis-row2-copy"><h2 class="fis-h2">Egyszerű ápolás</h2><p>Mosd gépben hidegen, fehérítő és öblítő nélkül. Levegőn szárítsd – így az anyag tovább megtartja a kompressziót.</p></div><div class="fis-row2-media nk-media nk-wide"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-fabric.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video></div></div></section>
 
-<section class="fis-cheaper"><div class="fis-wrap fis-row2"><div class="fis-row2-media nk-media"><img src="<?php echo esc_url( $nss . 'noriks-shapeshorts-3-kosi.jpg' ); ?>" alt="NORIKS ShapeShorts" loading="lazy"></div><div class="fis-row2-copy"><p class="fis-eyebrow">MEGÉRI</p><h2 class="fis-h2">Két fekete és egy fehér</h2><p>Egy rövidnadrág ára <span data-price="1">11.990 Ft</span>. A 3 darabos csomag ára <span data-price="3">25.990 Ft</span>, ez darabonként csak <span data-price="3-unit">8.663 Ft</span>. 30 napos pénzvisszafizetéssel vagy méretcserével.</p></div></div></section>
+<section class="fis-cheaper"><div class="fis-wrap fis-row2"><div class="fis-row2-media nk-media"><video src="<?php echo esc_url( $nss . 'noriks-shapeshorts-product.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video></div><div class="fis-row2-copy"><p class="fis-eyebrow">MEGÉRI</p><h2 class="fis-h2">Három darab kedvezőbb áron</h2><p>Egy rövidnadrág ára <span data-price="1">11.990 Ft</span>. A 3 darabos csomag ára <span data-price="3">25.990 Ft</span>, ez darabonként csak <span data-price="3-unit">8.663 Ft</span>. 30 napos pénzvisszafizetéssel vagy méretcserével.</p></div></div></section>
 
 <style>
 /* 2) Video hero */

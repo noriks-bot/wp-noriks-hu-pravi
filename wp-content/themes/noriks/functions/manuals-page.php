@@ -167,7 +167,7 @@ function noriks_manuals_list() {
         ),
         array(
             'file'  => 'noriks-shapeshorts.pdf',
-            'sku'   => 'NORIKS-SHORTS-2',
+            'sku'   => array( 'NORIKS-SHAPE', 'NORIKS-SHORTS-2' ),
             'title' => 'NORIKS ShapeShorts — magas derekú férfi kompressziós rövidnadrág',
             'sub'   => 'Célzott kompresszió a derékon és a hason, merevítős magas derék, varrás nélküli anyag.',
         ),
