@@ -23,18 +23,18 @@ $nsc = get_template_directory_uri() . '/img/shiftclog/';
 
 <section class="fis-experts"><div class="fis-wrap fis-exp-grid"><div class="fis-exp-quote"><h2 class="fis-h2">Egész napos talpon léthez készült</h2>
 <p>A merev, kemény talpú cipőkkel szemben a NORIKS ShiftClog <strong>követi a láb természetes mozgását</strong>. A vastag puha talp tompítja a lépést, a széles orr helyet ad a lábujjaknak, a talp pedig biztonságban tart.</p>
-<p>✔ Puha talp és sarokpárna<br>✔ Csak belebújsz – fűző nélkül<br>✔ Fekete, bézs és krém, 36–47-es méret</p>
+<p>✔ Puha talp és sarokpárna<br>✔ Csak belebújsz – fűző nélkül<br>✔ Fekete és bézs, 36–47-es méret</p>
 <p class="fis-exp-author"><strong>Nézd meg közelről</strong><br>Talp, rugalmasság és színek.</p></div>
 <div class="fis-exp-cards">
 <div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-product.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Puha talp</div><div class="fis-exp-role">Sarokpárna</div></div></div>
 <div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-flex.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Rugalmas</div><div class="fis-exp-role">Minden lépéssel együtt mozog</div></div></div>
-<div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-colors.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Három szín</div><div class="fis-exp-role">Fekete, bézs és krém</div></div></div>
+<div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-colors-crna-bez.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Két szín</div><div class="fis-exp-role">Fekete és bézs</div></div></div>
 </div></div></section>
 
 <section class="fis-thermo"><div class="fis-wrap"><p class="fis-eyebrow">Hol hordd</p><h2 class="fis-h2 fis-center">Konyhában, nedves padlón és a kertben</h2><div class="fis-thermo-grid">
 <div class="fis-thermo-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-chef.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-thermo-label">Egész műszak a konyhában</div></div>
 <div class="fis-thermo-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-wet.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-thermo-label">Biztosan a nedves padlón</div></div>
-<div class="fis-thermo-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-garden.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-thermo-label">Otthon és a kertben</div></div>
+<div class="fis-thermo-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-garden-bez.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-thermo-label">Otthon és a kertben</div></div>
 </div></div></section>
 
 <section class="fis-upg"><div class="fis-wrap"><h2 class="fis-h2 fis-center">Részletek, amelyek számítanak</h2><div class="fis-upg-grid">
@@ -46,7 +46,7 @@ $nsc = get_template_directory_uri() . '/img/shiftclog/';
 
 <section class="fis-eng"><div class="fis-wrap fis-row2"><div class="fis-row2-copy"><h2 class="fis-h2">Egy perc alatt tiszta</h2><p>Öblítsd le vízsugár alatt vagy töröld át nedves ruhával – és kész a következő műszakra.</p></div><div class="fis-row2-media nk-media nk-wide"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-rinse.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video></div></div></section>
 
-<section class="fis-cheaper"><div class="fis-wrap fis-row2"><div class="fis-row2-media nk-media"><img src="<?php echo esc_url( $nsc . 'noriks-shiftclog-3-para.jpg' ); ?>" alt="NORIKS ShiftClog" loading="lazy"></div><div class="fis-row2-copy"><p class="fis-eyebrow">MEGÉRI</p><h2 class="fis-h2">Egy pár munkába, egy otthonra, egy a kertbe</h2><p>Egy pár ára <span data-price="1">19.990 Ft</span>. A 3 páros csomag ára <span data-price="3">40.990 Ft</span>, ez páronként csak <span data-price="3-unit">13.663 Ft</span>. 30 napos pénzvisszafizetéssel vagy méretcserével.</p></div></div></section>
+<section class="fis-cheaper"><div class="fis-wrap fis-row2"><div class="fis-row2-media nk-media"><img src="<?php echo esc_url( $nsc . 'noriks-shiftclog-3-para-crna-bez.jpg' ); ?>" alt="NORIKS ShiftClog" loading="lazy"></div><div class="fis-row2-copy"><p class="fis-eyebrow">MEGÉRI</p><h2 class="fis-h2">Egy pár munkába, egy otthonra, egy a kertbe</h2><p>Egy pár ára <span data-price="1">19.990 Ft</span>. A 3 páros csomag ára <span data-price="3">40.990 Ft</span>, ez páronként csak <span data-price="3-unit">13.663 Ft</span>. 30 napos pénzvisszafizetéssel vagy méretcserével.</p></div></div></section>
 
 <style>
 /* 2) Video hero */

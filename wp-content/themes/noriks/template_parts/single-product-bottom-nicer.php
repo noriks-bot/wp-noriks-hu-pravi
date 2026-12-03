@@ -1934,7 +1934,7 @@ $shiftclog_faq = array(
   array('questioon' => 'Hogyan tisztítható?',
     'answer'    => 'Egyszerűen törölje át nedves ruhával, vagy öblítse le vízzel. Gyorsan szárad, és könnyen tisztán tartható.'),
   array('questioon' => 'Milyen színekben kapható?',
-    'answer'    => 'Fekete, bézs és krém. Több párat is rendelhet különböző színekben.'),
+    'answer'    => 'Fekete és bézs. Több párat is rendelhet különböző színekben.'),
   array('questioon' => 'Visszaküldhetem vagy kicserélhetem?',
     'answer'    => 'Igen. 30 napig visszakérheti a pénzét. 25.000 Ft feletti rendelésnél a szállítás ingyenes, és utánvéttel fizet, amikor megérkezik a csomag.'),
 );
