@@ -23,7 +23,7 @@ $nsc = get_template_directory_uri() . '/img/shiftclog/';
 
 <section class="fis-experts"><div class="fis-wrap fis-exp-grid"><div class="fis-exp-quote"><h2 class="fis-h2">Egész napos talpon léthez készült</h2>
 <p>A merev, kemény talpú cipőkkel szemben a NORIKS ShiftClog <strong>követi a láb természetes mozgását</strong>. A vastag puha talp tompítja a lépést, a széles orr helyet ad a lábujjaknak, a talp pedig biztonságban tart.</p>
-<p>✔ Puha talp és sarokpárna<br>✔ Csak belebújsz – fűző nélkül<br>✔ Fekete és bézs, 36–47-es méret</p>
+<p>✔ Puha talp és sarokpárna<br>✔ Csak belebújsz – fűző nélkül<br>✔ Fekete és bézs, 36–46-es méret</p>
 <p class="fis-exp-author"><strong>Nézd meg közelről</strong><br>Talp, rugalmasság és színek.</p></div>
 <div class="fis-exp-cards">
 <div class="fis-exp-card nk-media"><video src="<?php echo esc_url( $nsc . 'noriks-shiftclog-product.mp4' ); ?>" muted autoplay loop playsinline preload="metadata"></video><div class="fis-exp-cap"><div class="fis-exp-name">Puha talp</div><div class="fis-exp-role">Sarokpárna</div></div></div>

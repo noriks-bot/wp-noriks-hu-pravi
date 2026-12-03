@@ -7,7 +7,7 @@
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 $noriks_st = array(
     'uvod'    => 'A méretet a <strong>cipőmérete (EU)</strong> alapján válassza ki. A klumpa uniszex.',
-    'glava'   => array( 'Méret', 'Cipőméret (EU)' ),
+    'glava'   => array( 'Cipőméret (EU)' ),
     'vrstice' => function_exists( 'noriks_shiftclog_sizes' ) ? noriks_shiftclog_sizes() : array(),
     'opomba'  => 'Két méret között van? Válassza a nagyobbat.',
 );
