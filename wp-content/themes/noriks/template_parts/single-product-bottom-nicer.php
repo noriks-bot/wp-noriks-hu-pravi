@@ -53,6 +53,18 @@ if ( function_exists( 'noriks_is_type' ) ) {
         get_template_part( 'template_parts/product-bottom/why-shiftclog' );
     } elseif ( noriks_is_type( 'shapeshorts' ) ) {
         get_template_part( 'template_parts/product-bottom/why-shapeshorts' );
+    } elseif ( noriks_is_type( 'tank' ) ) {
+        get_template_part( 'template_parts/product-bottom/why-tank' );
+    } elseif ( noriks_is_type( 'utilitypants' ) ) {
+        get_template_part( 'template_parts/product-bottom/why-utilitypants' );
+    } elseif ( noriks_is_type( 'puretitan' ) ) {
+        get_template_part( 'template_parts/product-bottom/why-puretitan' );
+    } elseif ( noriks_is_type( 'gordura' ) ) {
+        get_template_part( 'template_parts/product-bottom/why-gordura' );
+    } elseif ( noriks_is_type( 'leash' ) ) {
+        get_template_part( 'template_parts/product-bottom/why-leash' );
+    } elseif ( noriks_is_type( 'kneesleeve' ) ) {
+        get_template_part( 'template_parts/product-bottom/why-kneesleeve' );
     } elseif ( noriks_is_type( 'slim' ) ) {
         get_template_part( 'template_parts/product-bottom/why-slim' );
     }
@@ -368,7 +380,7 @@ $knv = get_template_directory_uri() . '/img/kompresijske-videos/';
         <div style="background: #f9f9f9;padding: 0;padding-left: 10px; padding-right: 10px;" class="comparison-intro comparison-intro-gray ">
             <!--<h4 style="" class="highlight"><?php echo get_field("singlepp_content_standard_reviews_t1","options"); ?></h4>-->
             <h1 style="color:black; margin-bottom: 4px;">
-            <?php if ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts') ): ?>Nem csak Önnek áll rosszul az ing és a póló a has miatt.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') ): ?>Nem Ön az egyetlen, akinek egy hosszú műszak után ég a lába.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slim') ): ?>Nem csak Ön keres sima vonalat a ruha alatt.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ): ?>Nem csak Ön várja, hogy egy egész műszak után végre kivehesse a lábát a munkabakancsból.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slabproof') ): ?>Nem csak Önnek ég a lába egy talpon töltött műszak után.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('norikshers') ): ?>
+            <?php if ( function_exists('noriks_is_type') && noriks_is_type('tank') ): ?>Nem csak Önnek van elege a vállba vágó pántokból.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('utilitypants') ): ?>Nem csak Önnek van szüksége olyan munkanadrágra, amely egész nap bírja.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('puretitan') ): ?>Nem csak Ön unja, hogy odaégett ételt súroljon, és kétévente új serpenyőt vegyen.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('gordura') ): ?>Nem csak Ön keres olyan bodyt, amely nem látszik a ruha alatt.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('leash') ): ?>Nem csak Önnek esett már le, maradt az asztalon vagy tűnt el a tömegben a telefonja.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kneesleeve') ): ?>Nem csak Ön szeretne stabilabb térdet edzés közben.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts') ): ?>Nem csak Önnek áll rosszul az ing és a póló a has miatt.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') ): ?>Nem Ön az egyetlen, akinek egy hosszú műszak után ég a lába.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slim') ): ?>Nem csak Ön keres sima vonalat a ruha alatt.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ): ?>Nem csak Ön várja, hogy egy egész műszak után végre kivehesse a lábát a munkabakancsból.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slabproof') ): ?>Nem csak Önnek ég a lába egy talpon töltött műszak után.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('norikshers') ): ?>
             
             Nem csak te keresed a ráncmentes, sima bőrt.
             <?php elseif ( function_exists('noriks_is_type') && noriks_is_type('bokserice') ): ?>
@@ -406,7 +418,7 @@ $knv = get_template_directory_uri() . '/img/kompresijske-videos/';
                 Nem vagy egyedül a tökéletes boxeralsó keresésében.
             <?php endif; ?>
             </h1>
-            <p class="note" style="color: black; margin-top: 0px; margin-bottom: 5px;"><?php if ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts') ): ?>Férfiak ezrei hordják már a NORIKS ShapeShortsot – magas derekú kompressziós rövidnadrágot a laposabb hasért a ruha alatt.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') ): ?>Már vásárlók ezrei hordják a NORIKS ShiftClog klumpát – könnyű, puha talpú és elöl széles.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slim') ): ?>Nők ezrei hordják már a NORIKS Slimet – alakformáló fehérneműt, amely lesimítja a vonalat, és a helyén marad.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ): ?>Szakik ezrei dolgoznak már NORIKS Tradesman zokniban – puha párnázás, megerősített sarok és boltozatpánt.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slabproof') ): ?>Szakik ezrei dolgoznak már NORIKS SlabProof zokniban – zónás párnázás ott, ahol a lépés a legerősebben üt, megerősített sarok és orr, és száraz láb az egész műszak alatt.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('norikshers') ): ?>Több ezer nő használja már a NORIKS HERS szilikonos kollagén tapaszokat a simább, feszesebb bőrért.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('bokserice') ): ?>Több ezer férfi hordja már a NORIKS boxert – kényelem, ami egész nap kitart.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('fisiorest') ): ?>Emberek ezrei használják már a NORIKS NeckRelaxet a kisebb nyakfájdalomért és feszültségért – trakció, rezgés és meleg egy eszközben.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('bunion') ): ?>Emberek ezrei használják már a NORIKS bütyökkorrigálót a kisebb fájdalomért és a nagylábujj helyesebb tartásáért – otthon, tévénézés vagy alvás közben.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('ortopas') ): ?>Emberek ezrei viselik már a NORIKS ortopédiai hátövet a kisebb fájdalomért és stabilabb hátért – munka közben, teheremelésnél és hosszú ülés során.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kompresijske-nogavice') ): ?>Több ezer férfi hordja már a NORIKS kompressziós zoknit a könnyebb, pihentebb lábakért – munkában, utazás közben és edzésen.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('leakboxers') ): ?>Több ezer férfi hordja már a NORIKS nedvszívó boxeralsót a szárazságért és az önbizalomért – betétek és pelenkák nélkül.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kompresijske-majice') ): ?>Több ezer férfi hordja már a NORIKS kompressziós pólót a kisimított hasért, a jobb testtartásért és a több önbizalomért.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('ortopedski-jastuk') ): ?>Vásárlók ezrei használják már a NORIKS ErgoSit ortopéd ülőpárnát a farokcsont-, hát- és csípőfájdalom nélküli ülésért – az autóban, az irodában és otthon.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kidsnest') ): ?>Több ezer szülő cserélte már le a hagyományos párnát a NORIKS KidsNestre – csendesebb éjszakák, orron át légzés és valóban pihentető alvás.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('winecooler') ): ?>Emberek ezrei hűtik már a borukat a NORIKS WineCoolerrel – rozsdamentes acél hűtőrúd kiöntővel, jeges vödör és felvizezett bor nélkül.<?php else: ?><?php echo get_field("singlepp_content_standard_reviews_t3","options"); ?><?php endif; ?></p>
+            <p class="note" style="color: black; margin-top: 0px; margin-bottom: 5px;"><?php if ( function_exists('noriks_is_type') && noriks_is_type('tank') ): ?>Nők ezrei viselik már a NORIKS Comfort trikót – beépített melltartó merevítő nélkül, széles, puha vállpántok, és nem látszik a melltartó vonala.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('utilitypants') ): ?>Szakemberek ezrei viselik már a NORIKS UtilityPants nadrágot – 4 irányban rugalmas, vízálló, és 10 zsebbel készült az egész munkanapra.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('puretitan') ): ?>Vásárlók ezrei főznek már NORIKS PureTitan serpenyőben – 100% tiszta titán bevonat nélkül, kovácsolt felület, amelyre nem ragad rá az étel.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('gordura') ): ?>Vásárlók ezrei viselik már a NORIKS ShapeBodyt a mindennapi ruháik alatt.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('leash') ): ?>Vásárlók ezrei viselik már a NORIKS Leash pántot – a telefon Önhöz rögzítve marad a városban, koncerten és a vízen.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kneesleeve') ): ?>Sportolók ezrei edzenek már NORIKS KneeSleeve térdszorítóban – célzott kompresszió, csúszásgátló szilikon és légáteresztő kötött anyag.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts') ): ?>Férfiak ezrei hordják már a NORIKS ShapeShortsot – magas derekú kompressziós rövidnadrágot a laposabb hasért a ruha alatt.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') ): ?>Már vásárlók ezrei hordják a NORIKS ShiftClog klumpát – könnyű, puha talpú és elöl széles.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slim') ): ?>Nők ezrei hordják már a NORIKS Slimet – alakformáló fehérneműt, amely lesimítja a vonalat, és a helyén marad.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ): ?>Szakik ezrei dolgoznak már NORIKS Tradesman zokniban – puha párnázás, megerősített sarok és boltozatpánt.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('slabproof') ): ?>Szakik ezrei dolgoznak már NORIKS SlabProof zokniban – zónás párnázás ott, ahol a lépés a legerősebben üt, megerősített sarok és orr, és száraz láb az egész műszak alatt.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('norikshers') ): ?>Több ezer nő használja már a NORIKS HERS szilikonos kollagén tapaszokat a simább, feszesebb bőrért.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('bokserice') ): ?>Több ezer férfi hordja már a NORIKS boxert – kényelem, ami egész nap kitart.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('fisiorest') ): ?>Emberek ezrei használják már a NORIKS NeckRelaxet a kisebb nyakfájdalomért és feszültségért – trakció, rezgés és meleg egy eszközben.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('bunion') ): ?>Emberek ezrei használják már a NORIKS bütyökkorrigálót a kisebb fájdalomért és a nagylábujj helyesebb tartásáért – otthon, tévénézés vagy alvás közben.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('ortopas') ): ?>Emberek ezrei viselik már a NORIKS ortopédiai hátövet a kisebb fájdalomért és stabilabb hátért – munka közben, teheremelésnél és hosszú ülés során.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kompresijske-nogavice') ): ?>Több ezer férfi hordja már a NORIKS kompressziós zoknit a könnyebb, pihentebb lábakért – munkában, utazás közben és edzésen.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('leakboxers') ): ?>Több ezer férfi hordja már a NORIKS nedvszívó boxeralsót a szárazságért és az önbizalomért – betétek és pelenkák nélkül.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kompresijske-majice') ): ?>Több ezer férfi hordja már a NORIKS kompressziós pólót a kisimított hasért, a jobb testtartásért és a több önbizalomért.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('ortopedski-jastuk') ): ?>Vásárlók ezrei használják már a NORIKS ErgoSit ortopéd ülőpárnát a farokcsont-, hát- és csípőfájdalom nélküli ülésért – az autóban, az irodában és otthon.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('kidsnest') ): ?>Több ezer szülő cserélte már le a hagyományos párnát a NORIKS KidsNestre – csendesebb éjszakák, orron át légzés és valóban pihentető alvás.<?php elseif ( function_exists('noriks_is_type') && noriks_is_type('winecooler') ): ?>Emberek ezrei hűtik már a borukat a NORIKS WineCoolerrel – rozsdamentes acél hűtőrúd kiöntővel, jeges vödör és felvizezett bor nélkül.<?php else: ?><?php echo get_field("singlepp_content_standard_reviews_t3","options"); ?><?php endif; ?></p>
         </div>
     </section>
 </div>
@@ -508,6 +520,12 @@ $rv_fallback_title = $is_kneefix_page ? 'NORIKS KneeFix térdrögzítő'
   if ( function_exists('noriks_is_type') && noriks_is_type('tradesman') ) { $rv_fallback_title = 'NORIKS Tradesman munkazokni'; }
   if ( function_exists('noriks_is_type') && noriks_is_type('shiftclog') ) { $rv_fallback_title = 'NORIKS ShiftClog | Munkaklumpa puha talppal'; }
   if ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts') ) { $rv_fallback_title = 'NORIKS ShapeShorts | Magas derekú férfi kompressziós rövidnadrág'; }
+  if ( function_exists('noriks_is_type') && noriks_is_type('tank') ) { $rv_fallback_title = 'NORIKS Comfort | Trikó beépített melltartóval'; }
+  if ( function_exists('noriks_is_type') && noriks_is_type('utilitypants') ) { $rv_fallback_title = 'NORIKS UtilityPants | Rugalmas, vízálló munkanadrág 10 zsebbel'; }
+  if ( function_exists('noriks_is_type') && noriks_is_type('puretitan') ) { $rv_fallback_title = 'NORIKS PureTitan | Serpenyő 100% tiszta titánból'; }
+  if ( function_exists('noriks_is_type') && noriks_is_type('gordura') ) { $rv_fallback_title = 'NORIKS ShapeBody | Alakformáló body'; }
+  if ( function_exists('noriks_is_type') && noriks_is_type('leash') ) { $rv_fallback_title = 'NORIKS Leash | Visszahúzódó biztonsági telefonpánt acélkábellel'; }
+  if ( function_exists('noriks_is_type') && noriks_is_type('kneesleeve') ) { $rv_fallback_title = 'NORIKS KneeSleeve | Kompressziós térd- és lábszorító (pár)'; }
   if ( function_exists('noriks_is_type') && noriks_is_type('slim') ) { $rv_fallback_title = 'NORIKS Slim alakformáló bugyi'; }
 
 // Include review pools (own pool per product group)
@@ -535,6 +553,18 @@ if ( function_exists('noriks_is_type') && noriks_is_type('snug') ) {
   include get_stylesheet_directory() . '/auto_reviews/HU_shiftclog.php';
 } elseif ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts') ) {
   include get_stylesheet_directory() . '/auto_reviews/HU_shapeshorts.php';
+} elseif ( function_exists('noriks_is_type') && noriks_is_type('tank') ) {
+    include get_stylesheet_directory() . '/auto_reviews/HU_tank.php';
+} elseif ( function_exists('noriks_is_type') && noriks_is_type('utilitypants') ) {
+    include get_stylesheet_directory() . '/auto_reviews/HU_utilitypants.php';
+} elseif ( function_exists('noriks_is_type') && noriks_is_type('puretitan') ) {
+    include get_stylesheet_directory() . '/auto_reviews/HU_puretitan.php';
+} elseif ( function_exists('noriks_is_type') && noriks_is_type('gordura') ) {
+    include get_stylesheet_directory() . '/auto_reviews/HU_gordura.php';
+} elseif ( function_exists('noriks_is_type') && noriks_is_type('leash') ) {
+    include get_stylesheet_directory() . '/auto_reviews/HU_leash.php';
+} elseif ( function_exists('noriks_is_type') && noriks_is_type('kneesleeve') ) {
+    include get_stylesheet_directory() . '/auto_reviews/HU_kneesleeve.php';
 } elseif ( function_exists('noriks_is_type') && noriks_is_type('slim') ) {
   include get_stylesheet_directory() . '/auto_reviews/HU_slim.php';
 } else
@@ -971,6 +1001,12 @@ $noriks_no_photos = function_exists('noriks_is_type') && (
         noriks_is_type('tradesman') ||
         noriks_is_type('shiftclog') ||
         noriks_is_type('shapeshorts') ||
+        noriks_is_type('tank') ||
+        noriks_is_type('utilitypants') ||
+        noriks_is_type('puretitan') ||
+        noriks_is_type('gordura') ||
+        noriks_is_type('leash') ||
+        noriks_is_type('kneesleeve') ||
         noriks_is_type('slim')
   );
   // MAJICE i BOKSERICE: recenzije BEZ fotografija - isti uvjet kao nove why sekcije.
@@ -986,7 +1022,7 @@ $noriks_no_photos = function_exists('noriks_is_type') && (
   // Izdelki z lastnim imenom v karticah mnenj ne smejo dobiti nakljucnega izdelka iz kataloga.
   $rv_own_name = ( function_exists('noriks_is_type') && (
       noriks_is_type('cloud') || noriks_is_type('cloath') || noriks_is_type('hyd') || noriks_is_type('snug')
-   || noriks_is_type('kompwom') || ( noriks_is_type('bowl') || noriks_is_type('winecooler') || noriks_is_type('mamabelt') ) || noriks_is_type('pal') || noriks_is_type('red') || noriks_is_type('kneeheat') || noriks_is_type('slabproof') || noriks_is_type('tradesman') || noriks_is_type('shiftclog') || noriks_is_type('shapeshorts') || noriks_is_type('slim')
+   || noriks_is_type('kompwom') || ( noriks_is_type('bowl') || noriks_is_type('winecooler') || noriks_is_type('mamabelt') ) || noriks_is_type('pal') || noriks_is_type('red') || noriks_is_type('kneeheat') || noriks_is_type('slabproof') || noriks_is_type('tradesman') || noriks_is_type('shiftclog') || noriks_is_type('shapeshorts') || noriks_is_type('tank') || noriks_is_type('utilitypants') || noriks_is_type('puretitan') || noriks_is_type('gordura') || noriks_is_type('leash') || noriks_is_type('kneesleeve') || noriks_is_type('slim')
    || noriks_is_type('controlpro') || noriks_is_type('kidsnest') || noriks_is_type('ortopedski-jastuk')
    || noriks_is_type('bunion') || noriks_is_type('fisiorest') || noriks_is_type('ortopas')
    || noriks_is_type('norikshers') || noriks_is_type('kompresijske-nogavice') ) );
@@ -1899,6 +1935,126 @@ $slim_faq = array(
     'answer'    => 'Igen, <strong>30 napja</strong> van a pénz visszakérésére vagy a méret cseréjére. Elég egy e-mail, űrlapok nélkül.'),
 );
 
+$is_p6_tank = ( function_exists('noriks_is_type') && noriks_is_type('tank') );
+$p6_tank_faq = array(
+  array('questioon' => 'Milyen előnyei vannak a beépített melltartós trikónak?',
+    'answer'    => 'A trikóba melltartó van beépítve, így merevítős melltartóra már nincs szüksége. Puha, szellőző, és elsimítja a hátat, a melltartó látható vonalai nélkül – olyan kényelmes, hogy elfelejti, hogy viseli.'),
+  array('questioon' => 'Valóban megtart a beépített melltartó?',
+    'answer'    => 'Igen. A beépített melltartó egész napos, valódi tartásra készült – nem csupán egy vékony pánt. A helyén marad, emel és tart, szúrás és bevágás nélkül.'),
+  array('questioon' => 'Melyik méretre van szükségem?',
+    'answer'    => 'A méretet a mellbőség alapján válassza ki: S 84 – 89 cm, M 89 – 97 cm, L 97 – 104 cm, XL 104 – 112 cm, 2XL 112 – 119 cm, 3XL 119 – 127 cm. Ha két méret között van, a lazább fazonhoz a nagyobbat, az erősebb tartáshoz a kisebbet válassza.'),
+  array('questioon' => 'A betétek bele vannak varrva, vagy elmozdulnak?',
+    'answer'    => 'A betétek bele vannak varrva, és nem csúsznak el – sem napközben, sem mosás után.'),
+  array('questioon' => 'Hogyan kell mosni?',
+    'answer'    => 'Mossa mosógépben, hideg vízzel, kímélő programon, és fektetve vagy felakasztva szárítsa. Kerülje a szárítógépet, hogy az anyag és a beépített melltartó tovább tartson.'),
+  array('questioon' => 'Milyen színekben kapható?',
+    'answer'    => 'Bézs, fekete és fehér színben, S-től 3XL-ig.'),
+  array('questioon' => 'Mi van, ha nem felel meg?',
+    'answer'    => '30 napja van a pénzvisszatérítésre vagy a méretcserére. A szállítás 25.000 Ft feletti rendelés esetén ingyenes, és utánvéttel fizet – csak akkor, amikor a csomag megérkezik.'),
+);
+
+$is_p6_utilitypants = ( function_exists('noriks_is_type') && noriks_is_type('utilitypants') );
+$p6_utilitypants_faq = array(
+  array('questioon' => 'Melyik méretet rendeljem?',
+    'answer'    => 'A szabás <strong>normál és szűk közötti</strong>. Ha két méret között van, <strong>a nagyobb méret megrendelését javasoljuk</strong>. Vásárlás előtt nézze meg a mérettáblázatot: méretek S-től (derék 78–82 cm) 3XL-ig (derék 102–107 cm).'),
+  array('questioon' => 'Tényleg vízálló a nadrág?',
+    'answer'    => 'Igen. A megerősített <strong>softshell</strong> nem szívja magába a vizet, mint a hagyományos vászon munkanadrágok vagy a farmerek — a víz egyszerűen lepereg az anyagról, így Ön <strong>egész nap száraz marad, és kényelmesen érzi magát</strong>, esőben is, és akkor is, ha nedves talajon térdel.'),
+  array('questioon' => 'Hány zseb van rajta?',
+    'answer'    => '<strong>10 funkcionális zseb:</strong> 2 mély felső elülső, 2 biztonságos, cipzáras oldalzseb a combon, 2 tépőzáras zseb a mérőszalagnak, 2 hátsó zseb és 2 zseb a csavarhúzónak vagy ollónak. Emellett <strong>szerszámtartó csat</strong> is van az övbújtatón.'),
+  array('questioon' => 'Egész munkanapon át kényelmes?',
+    'answer'    => 'Igen. Az anyag <strong>4 irányban rugalmas</strong>, és Önnel együtt mozog, a légáteresztő, nedvességelvezető réteg pedig megakadályozza, hogy az izzadság megrekedjen — a 12 órás munkanapokon is. Könnyű, és térdelve is kényelmes.'),
+  array('questioon' => 'Elég strapabíró az építkezésre?',
+    'answer'    => 'Igen. Kifejezetten szakemberek és szabadban dolgozók számára tervezték: <strong>megerősített a terhelt pontokon</strong>, <strong>dupla a térdrésze</strong>, és <strong>szakadásálló rip-stop anyagból</strong> készült. A Power-shell külső réteg rugalmas és erős, és megakadályozza a kopás látható nyomait.'),
+  array('questioon' => 'Egész évben hordhatom?',
+    'answer'    => 'Igen. A NORIKS UtilityPants <strong>mind a 4 évszakra</strong> készült: a hideg reggeleken melegít, napközben pedig a légáteresztő, nedvességelvezető rétegnek köszönhetően nem melegszik túl benne.'),
+  array('questioon' => 'Milyen színekben és hosszban kapható?',
+    'answer'    => '<strong>2 színben kapható: szürke és fekete</strong>. Egyféle hosszban készül; a belső szárhossz a mérettel együtt nő — 76,2 cm-től (S) 80,2 cm-ig (3XL).'),
+  array('questioon' => 'Meddig küldhetem vissza a terméket?',
+    'answer'    => 'A rendelés átvételétől számítva <strong>30 napos visszaküldési joga</strong> van, ha a termék eredeti csomagolásban és új állapotban van. Másik méretre van szüksége? Írjon nekünk, és segítünk a cserében.'),
+  array('questioon' => 'Mennyibe kerül a szállítás?',
+    'answer'    => '<strong>Ingyenes szállítás 25.000 Ft feletti rendelés esetén.</strong> Utánvéttel is fizethet.'),
+);
+
+$is_p6_puretitan = ( function_exists('noriks_is_type') && noriks_is_type('puretitan') );
+$p6_puretitan_faq = array(
+  array('questioon' => 'Leragad az étel a serpenyőben?',
+    'answer'    => 'Nem, és pontosan ebben más a tiszta titán. A hagyományos inox serpenyővel ellentétben nincs szükség külön trükkökre vagy hosszú előmelegítésre – a megszokott módon főzhet. A kovácsolt, tiszta titán felülethez az étel természeténél fogva alig tapad, bármilyen vegyi bevonat nélkül.'),
+  array('questioon' => 'Miért titán, és miért nem hagyományos bevonatos serpenyő?',
+    'answer'    => 'A hagyományos serpenyő bevonata idővel kopik és pattogzik, ezért a serpenyőt néhány évente cserélni kell. A tiszta titán serpenyőn nincs bevonat – nincs benne PFAS, PTFE és PFOA –, így nincs, ami elkopjon vagy lepattogjon.'),
+  array('questioon' => 'Megfelel az én főzőlapomhoz?',
+    'answer'    => 'Igen – minden főzőlaphoz: indukció, gáz, elektromos főzőlap és üvegkerámia. Az alja ferrites rozsdamentes acélból készült, ezért indukción is működik, a serpenyő pedig sütőbe is tehető 260 °C-ig.'),
+  array('questioon' => 'Használhatok fém konyhai eszközöket?',
+    'answer'    => 'Igen. Fémlapátot, habverőt és csipeszt is használhat – a serpenyőn nincs bevonat, amely megkarcolódna vagy lepattogna.'),
+  array('questioon' => 'Hogyan kell tisztítani?',
+    'answer'    => 'Elég a meleg víz, egy kevés mosogatószer és egy mozdulat a szivaccsal. Mivel semmi sem ragad le és nem ég oda, a tisztítás néhány másodpercig tart. A serpenyő mosogatógépben is mosható.'),
+  array('questioon' => 'Melyik méretet válasszam?',
+    'answer'    => '26 cm – 1–2 főre (3 tojás), tojáshoz, zöldséghez és halhoz. 28 cm – a legsokoldalúbb választás 2–3 főre (5 tojás). 30 cm – családnak és nagyobb adagokhoz (8 tojás), hússzeletekhez és komplett ételekhez.'),
+  array('questioon' => 'Felforrósodik a nyele?',
+    'answer'    => 'Nem. A nyelet úgy tervezték, hogy hosszabb főzés után se forrósodjon fel. A nyél le is vehető – így a serpenyők tökéletesen egymásba rakhatók.'),
+  array('questioon' => 'Visszaküldhetem?',
+    'answer'    => 'Igen. 30 napos pénzvisszafizetést biztosítunk. A szállítás 25.000 Ft feletti rendelés esetén ingyenes, és utánvéttel fizet, amikor a csomag megérkezik.'),
+);
+
+$is_p6_gordura = ( function_exists('noriks_is_type') && noriks_is_type('gordura') );
+$p6_gordura_faq = array(
+  array('questioon' => 'Mi az a NORIKS ShapeBody?',
+    'answer'    => 'A NORIKS ShapeBody egyrészes alakformáló body, a vállpántoktól a rövid szárakig. Első rétegként, közvetlenül a bőrön viselendő, ruha, szoknya vagy nadrág alatt.'),
+  array('questioon' => 'Viselhetem a bodyhoz a saját melltartómat?',
+    'answer'    => 'Igen. A body felsőrésze nyitott, és közvetlenül a mell alatt végződik, így azt a melltartót viselheti hozzá, amely már megvan — hagyományosat, pánt nélkülit vagy sportmelltartót. A melltartót a body előtt vagy után is felveheti.'),
+  array('questioon' => 'Hogyan kell felvenni és bekapcsolni a bodyt?',
+    'answer'    => 'Elöl kapocssoros pánt fut a mell alatti vonaltól a has alsó részéig. Kapcsolja ki a kapcsokat, lépjen bele a szárakba, húzza fel a bodyt a csípőn át, tegye a pántokat a vállára, majd zárja be a kapcsokat alulról felfelé. Így egyedül, segítség nélkül veheti fel és le a bodyt.'),
+  array('questioon' => 'Milyenek a vállpántok és a szárak?',
+    'answer'    => 'A vállpántok szélesek, és ugyanabból az anyagból készültek, mint a body, ezért nem vágnak a vállba, mint a vékony pántok. A rövid szárak a comb közepéig érnek, és a body színével megegyező csipkeszegélyben végződnek.'),
+  array('questioon' => 'Látszik a body a ruha alatt?',
+    'answer'    => 'A body sima szabású, a felső szegélye egyenes és a mell alatt fut, a szárak pedig vastag szegély helyett csipkében végződnek. Világos ruhához a bézs, sötéthez a fekete színt válassza.'),
+  array('questioon' => 'Milyen színekben kapható?',
+    'answer'    => 'A NORIKS ShapeBody két színben kapható: <strong>bézs</strong> és <strong>fekete</strong>. Mindkettő ugyanazzal a szabással, ugyanazokkal az elülső kapcsokkal és ugyanazzal a csipkeszegéllyel készül.'),
+  array('questioon' => 'Milyen méretek vannak?',
+    'answer'    => 'Hat méretben kapható: <strong>S, M, L, XL, 2XL és 3XL</strong>. A body szabása testhezálló, de az elülső kapcsokat erőlködés nélkül kell tudnia bezárni. Ha két méret között van, írjon nekünk a rendelés előtt.'),
+  array('questioon' => 'Mi van, ha nem megfelelő a méret?',
+    'answer'    => '<strong>30 napja van a visszaküldésre</strong>. A szállítás 25.000 Ft felett ingyenes, és utánvéttel fizet — csak akkor, amikor a csomag megérkezik.'),
+);
+
+$is_p6_leash = ( function_exists('noriks_is_type') && noriks_is_type('leash') );
+$p6_leash_faq = array(
+  array('questioon' => 'Egyszerűen el tudja vágni a tolvaj a kábelt?',
+    'answer'    => 'A kábelben acélmag van, nem textil vagy műanyag. Egy gyors rántással vagy vágással semmire sem mennek – a tolvajok általában feladják, amint ellenállást éreznek.'),
+  array('questioon' => 'Továbbra is tölthetem a telefont?',
+    'answer'    => 'A vezeték nélküli és a MagSafe töltés a behelyezett lapkával is működik. Kábeles töltéshez a lapka néhány másodperc alatt kivehető – ragasztó és nyomok nélkül.'),
+  array('questioon' => 'Illik a telefonomhoz és a tokomhoz?',
+    'answer'    => 'Igen. A vékony lapka bármilyen telefon és tok közé befér, legyen az iPhone vagy Android, vastag védőtokkal is. Ha a tokja rápattintható a telefonra, a pánt működik.'),
+  array('questioon' => 'Kinyílhat véletlenül a karabiner?',
+    'answer'    => 'Nem. A karabiner csavarmenettel záródik, így nem nyílhat ki a tömegben, a sípályán vagy egy koncerten. Csak akkor nyílik, ha Ön kicsavarja.'),
+  array('questioon' => 'Milyen hosszú a kábel?',
+    'answer'    => 'Az acélkábel 60 cm-ig, nagyjából teljes karhosszig húzható ki, és magától visszahúzódik.'),
+  array('questioon' => 'Levehetem a telefont, amikor szeretném?',
+    'answer'    => 'Igen. Egyetlen mozdulattal lecsatolhatja a kampót a lapkáról, és amikor elindul otthonról, visszacsatolhatja.'),
+  array('questioon' => 'Mennyi ideig tart a szállítás?',
+    'answer'    => 'A rendeléseket gyorsan feladjuk, a szállítás pedig 25.000 Ft feletti rendelés esetén ingyenes. Utánvéttel fizet, amikor a csomag megérkezik.'),
+  array('questioon' => 'Mi van, ha nem felel meg?',
+    'answer'    => '30 napos pénzvisszafizetést biztosítunk – bonyodalmak és kérdések nélkül.'),
+);
+
+$is_p6_kneesleeve = ( function_exists('noriks_is_type') && noriks_is_type('kneesleeve') );
+$p6_kneesleeve_faq = array(
+  array('questioon' => 'Mire való a kompressziós térdszorító?',
+    'answer'    => 'A térdszorító azért készült, hogy magabiztosabban mozogjon. Extra támaszt ad az ízületnek sportolás közben vagy intenzív terhelés után, követi a mozdulatait, és nagyobb stabilitás és kényelem érzését nyújtja.'),
+  array('questioon' => 'Hogyan kell használni?',
+    'answer'    => 'Viselje kiegészítőként sportolás közben – extra támaszként edzésen vagy hosszabb terhelésnél. Nem kell állandóan viselnie: húzza fel, amikor több támaszra és kényelemre vágyik.'),
+  array('questioon' => 'A méreteim két méret közé esnek. Melyiket válasszam?',
+    'answer'    => 'A kisebb méretet javasoljuk – így illeszkedik a legjobban a térdszorító. A méretet a comb legszélesebb részén mért körfogat alapján válassza ki (S 35–45 cm, M 46–50 cm, L 51–57 cm, XL 58–63 cm, 2XL 64–69 cm, 3XL 70–75 cm).'),
+  array('questioon' => 'Viselhetem nadrág vagy farmer alatt?',
+    'answer'    => 'Igen, bővebb, kényelmes nadrág vagy farmer alatt. Mindegyik térdszorító csupán 2 mm vastag.'),
+  array('questioon' => 'Mit tartalmaz a csomag?',
+    'answer'    => 'Egy pár térdszorítót – a bal és a jobb lábra. Az egyenletes támaszhoz azt javasoljuk, hogy párban viselje.'),
+  array('questioon' => 'Hogyan kell ápolni?',
+    'answer'    => 'Kézi mosást javasolunk hideg vízben, de mosógépben is mosható. Fektetve, levegőn szárítsa, hogy megőrizze a rugalmasságát. Ne vasalja, ne fehérítse, ne tisztíttassa vegyileg.'),
+  array('questioon' => 'Milyen színekben kapható?',
+    'answer'    => 'Fekete színben S-től 3XL-ig, fehérben S-től XL-ig.'),
+  array('questioon' => 'Visszaküldhetem?',
+    'answer'    => 'Igen. 30 napos pénzvisszafizetést biztosítunk. A szállítás 25.000 Ft feletti rendelés esetén ingyenes, és utánvéttel fizet, amikor a csomag megérkezik.'),
+);
+
 $is_shapeshorts = ( function_exists('noriks_is_type') && noriks_is_type('shapeshorts') );
 $shapeshorts_faq = array(
   array('questioon' => 'Miben különbözik a hagyományos alakformáló fehérneműtől?',
@@ -2144,10 +2300,16 @@ $mamabelt_faq = array(
     'answer'    => '30 napja van a pénz visszakérésére. 25.000 Ft feletti rendelésnél ingyenes a szállítás, és utánvéttel fizet, amikor a csomag megérkezik.'),
 );
 
-$faq_pick = function( $title, $list ) use ( $is_shapeshorts, $shapeshorts_faq, $is_shiftclog, $shiftclog_faq, $is_mamabelt, $mamabelt_faq, $is_winecooler, $winecooler_faq, $is_slim, $slim_faq, $is_tradesman, $tradesman_faq, $is_slabproof, $slabproof_faq, $is_bowl, $bowl_faq, $is_snug, $snug_faq, $is_kompwom, $kompwom_faq, $is_pal, $pal_faq, $is_red, $red_faq, $is_kneeheat, $kneeheat_faq, $is_hyd_faq, $hyd_faq, $is_cloud_faq, $cloud_faq, $is_cloath_faq, $cloath_faq, $is_controlpro_faq, $controlpro_faq, $is_knc, $knc_faq, $is_bunion_page, $bunion_faq, $is_ortopas_page, $ortopas_faq, $is_fisiorest_page, $fisiorest_faq, $is_norikshers_page, $norikshers_faq, $is_leakboxers, $leakboxers_faq, $is_kompmajice, $kompmajice_faq, $is_kidsnest, $kidsnest_faq, $is_jastuk, $jastuk_faq, $is_kneefix_faq, $kneefix_faq ) {
+$faq_pick = function( $title, $list ) use ( $is_p6_tank, $p6_tank_faq, $is_p6_utilitypants, $p6_utilitypants_faq, $is_p6_puretitan, $p6_puretitan_faq, $is_p6_gordura, $p6_gordura_faq, $is_p6_leash, $p6_leash_faq, $is_p6_kneesleeve, $p6_kneesleeve_faq, $is_shapeshorts, $shapeshorts_faq, $is_shiftclog, $shiftclog_faq, $is_mamabelt, $mamabelt_faq, $is_winecooler, $winecooler_faq, $is_slim, $slim_faq, $is_tradesman, $tradesman_faq, $is_slabproof, $slabproof_faq, $is_bowl, $bowl_faq, $is_snug, $snug_faq, $is_kompwom, $kompwom_faq, $is_pal, $pal_faq, $is_red, $red_faq, $is_kneeheat, $kneeheat_faq, $is_hyd_faq, $hyd_faq, $is_cloud_faq, $cloud_faq, $is_cloath_faq, $cloath_faq, $is_controlpro_faq, $controlpro_faq, $is_knc, $knc_faq, $is_bunion_page, $bunion_faq, $is_ortopas_page, $ortopas_faq, $is_fisiorest_page, $fisiorest_faq, $is_norikshers_page, $norikshers_faq, $is_leakboxers, $leakboxers_faq, $is_kompmajice, $kompmajice_faq, $is_kidsnest, $kidsnest_faq, $is_jastuk, $jastuk_faq, $is_kneefix_faq, $kneefix_faq ) {
   $is_info = ( stripos( (string) $title, 'Termék Információ' ) !== false );
   if ( $is_snug && $is_info ) { return $snug_faq; }
   if ( $is_kompwom && $is_info ) { return $kompwom_faq; }
+  if ( $is_p6_tank && $is_info ) { return $p6_tank_faq; }
+  if ( $is_p6_utilitypants && $is_info ) { return $p6_utilitypants_faq; }
+  if ( $is_p6_puretitan && $is_info ) { return $p6_puretitan_faq; }
+  if ( $is_p6_gordura && $is_info ) { return $p6_gordura_faq; }
+  if ( $is_p6_leash && $is_info ) { return $p6_leash_faq; }
+  if ( $is_p6_kneesleeve && $is_info ) { return $p6_kneesleeve_faq; }
   if ( $is_shapeshorts && $is_info ) { return $shapeshorts_faq; }
   if ( $is_shiftclog && $is_info ) { return $shiftclog_faq; }
   if ( $is_tradesman && $is_info ) { return $tradesman_faq; }
