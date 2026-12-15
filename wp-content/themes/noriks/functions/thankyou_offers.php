@@ -20,7 +20,7 @@ define( 'NORIKS_TY2_OPTION', 'noriks_ty2_offers_v2' );
 /** Privzete cene po komadu po SKU (veljajo, ce v adminu cena po komadu ni vpisana). */
 function noriks_ty2_default_unit_prices() {
     return array(
-        'NORIKS-SHIRTS-ORTO' => 2890,
+        'NORIKS-SHIRTS-ORTO' => 1790,
         'NORIKS-KOMPSFIT'    => 3990,
         'NORIKS-SLIM'        => 5990,   // +1 Slim v koraku 1: priblizno 50 % akcijske cene
         // priblizno 50 % akcijske cene, zaokrozeno navzdol
@@ -38,7 +38,7 @@ function noriks_ty2_default_unit_prices() {
  */
 function noriks_ty2_default_pack_prices() {
     return array(
-        'NORIKS-SHIRTS-ORTO' => array( 1 => 2890, 3 => 7190, 6 => 12590 ),
+        'NORIKS-SHIRTS-ORTO' => array( 1 => 1790, 3 => 4690, 6 => 8290 ),
     );
 }
 
@@ -69,8 +69,8 @@ function noriks_ty2_default_offers() {
         array( 'uid' => 'kneefix1',  'sku' => 'NORIKS-KNEEFIX',  'qty' => 1, 'color' => '', 'cat' => '', 'label' => '1x KneeFix térdrögzítő', 'img' => '' ),
         array( 'sku' => 'NORIKS-SHIRTS-ORTO', 'qty' => 3, 'color' => 'Fekete', 'cat' => '', 'label' => '3x Fekete póló', 'img' => 'sku:NORIKS-ALL-BLACK-3-PACK' ),
         array( 'sku' => 'NORIKS-SHIRTS-ORTO', 'qty' => 6, 'color' => 'Fekete', 'cat' => '', 'label' => '6x Fekete póló', 'img' => 'sku:NORIKS-ALL-BLACK-6-PACK' ),
-        array( 'sku' => 'NORIKS-SHIRTS-ORTO', 'qty' => 3, 'color' => 'Fekete, Szürke, Fehér', 'cat' => '', 'label' => '3x Póló vegyes színekben', 'img' => 'sku:NORIKS-MONOCHROME-3-PACK' ),
-        array( 'sku' => 'NORIKS-SHIRTS-ORTO', 'qty' => 6, 'color' => 'Fekete, Szürke, Sötétkék, Zöld, Bez, Fehér', 'cat' => '', 'label' => '6x Póló vegyes színekben', 'img' => 'everyday-6X.jpg' ),
+        array( 'sku' => 'NORIKS-SHIRTS-ORTO', 'qty' => 3, 'color' => 'Fekete, Sötétkék, Zöld', 'cat' => '', 'label' => '3x Póló vegyes színekben', 'img' => 'https://noriks.com/hr/wp-content/uploads/2026/12/ty-majice-mix-3x.jpg' ),
+        array( 'sku' => 'NORIKS-SHIRTS-ORTO', 'qty' => 6, 'color' => 'Zöld, Sötétkék, Fekete', 'cat' => '', 'label' => '6x Póló vegyes színekben', 'img' => 'https://noriks.com/hr/wp-content/uploads/2026/12/ty-majice-mix-6x.jpg' ),
         array( 'sku' => 'NORIKS-KOMPSFIT',    'qty' => 1, 'color' => 'Fekete', 'cat' => '', 'label' => '1x Fekete FIT kompressziós póló', 'img' => '' ),
         array( 'sku' => 'NORIKS-KOMPSFIT',    'qty' => 3, 'color' => 'Fekete', 'cat' => '', 'label' => '3x Fekete FIT kompressziós póló', 'img' => '' )
     );
@@ -503,7 +503,7 @@ function noriks_ty2_bf_kompsfit_cards( $order ) {
 /** Vrstice koraka 2 za preizkus: 1x crna majica + crne majice naprej, brez KOMPSFIT. */
 function noriks_ty2_bf_kompsfit_vrstice( $rows, $order ) {
     if ( ! noriks_ty2_bf_kompsfit_aktiven( $order ) ) { return $rows; }
-    $crne = array( array( 'uid' => 'bfmajica1', 'active' => 1, 'sku' => 'NORIKS-ONE-BLACK', 'qty' => 1, 'color' => '', 'cat' => '', 'label' => '1x Fekete póló', 'img' => 'https://noriks.com/hr/wp-content/uploads/2025/09/black-1.jpg', 'unit' => '', 'price' => 2890 ) );   // ista enojna crna majica in cena kot v koraku 1
+    $crne = array( array( 'uid' => 'bfmajica1', 'active' => 1, 'sku' => 'NORIKS-ONE-BLACK', 'qty' => 1, 'color' => '', 'cat' => '', 'label' => '1x Fekete póló', 'img' => 'https://noriks.com/hr/wp-content/uploads/2025/09/black-1.jpg', 'unit' => '', 'price' => 1790 ) );   // ista enojna crna majica in cena kot v koraku 1
     $ostale = array();
     foreach ( $rows as $r ) {
         $sku = strtoupper( (string) ( $r['sku'] ?? '' ) );
