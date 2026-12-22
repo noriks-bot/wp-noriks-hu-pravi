@@ -292,21 +292,6 @@ Próbálja ki a NORIKS-t kedvezőbben.
       </div>
     </a>
 
-    <!-- Card 6 - Nyári akció (summer sale) -->
-    <a class="collection-card" href="/hu/product-category/nyari-akcio/">
-      <div class="collection-card__media">
-        <img src="https://noriks.com/hu/wp-content/uploads/2026/07/ChatGPT-Image-Jul-9-2026-09_32_25-AM-1.png" alt="Nyári akció" />
-      </div>
-      <div class="collection-card__body">
-        <div class="collection-card__text">
-          <div class="collection-card__topline">
-            <h3 class="collection-card__name">Nyári akció</h3>
-          </div>
-          <p class="collection-card__desc">A nyár legjobb árai.</p>
-        </div>
-        <span class="collection-card__arrow" aria-hidden="true">›</span>
-      </div>
-    </a>
 
 
   </div>
