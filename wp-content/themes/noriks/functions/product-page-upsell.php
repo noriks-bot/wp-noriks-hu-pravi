@@ -82,20 +82,18 @@ function noriks_pp_upsell_id_by_sku( $sku, $fallback = 0 ) {
 
 function noriks_pp_upsell_config() {
 	return apply_filters( 'noriks_pp_upsell_config', array(
-		// 20.11.2026: bokserice umaknjene -> 2 para SlabProof carapa (jednostavan proizvod,
-		// velicina iz atributa proizvoda). Bokserice su bile: 2781, 4x, 7190, NORIKS-BOX-BLACK-4-PACK-UPSELL.
-		// Po SKU, ne po ID (rezerva = ID na tem trgu: 21945).
-		'product_id' => noriks_pp_upsell_id_by_sku( 'NORIKS-SLABPROOF', 21945 ), // SlabProof carape (jednostavan proizvod)
-		'qty'        => 2,                       // uvijek 2 para, iste velicine
-		'total'      => 3990,                    // cijena za oba para
-		'title'      => '2x Fekete téli zokni',
-		'desc'       => 'Meleg és kényelmes — adja a rendeléshez %s%% kedvezménnyel.', // %s = izracunati popust
+		// 9.12.2026 (Dejan): spet 4x crne bokserice, kot pred 20.11. (vmes: 2x SlabProof nogavice, NORIKS-SLABPROOF).
+		// Po SKU, ne po ID; 2781 = crne bokserice na tem trgu.
+		'product_id' => noriks_pp_upsell_id_by_sku( 'NORIKS-BOXERS-BLACK', 2781 ),
+		'qty'        => 4,                       // vedno 4 kosi, iste velikosti
+		'total'      => 7190,                   // cena za vse 4 kose
+		'title'      => '4x Fekete boxer',
+		'desc'       => 'Szellős és puha — adja a rendeléshez %s%% kedvezménnyel.', // %s = izracunani popust
 		'size_attr'  => 'Méret',
-		'aria'       => 'Zokni mérete',
-		// Interna oznaka paketa (SKU konvencija kao kod bundle proizvoda + UPSELL na kraju).
-		'sku'        => 'NORIKS-SLABPROOF-2-PACK-UPSELL',
-		'image'      => get_template_directory_uri() . '/img/upsell/upsell-2x-slabproof-carape.webp', // 2 para (slika iz galerije izdelka)
-		'badge'      => true, // okrugla znacka s popustom na slici
+		'aria'       => 'Boxer mérete',
+		'sku'        => 'NORIKS-BOX-BLACK-4-PACK-UPSELL',
+		'image'      => get_template_directory_uri() . '/img/upsell/upsell-4x-crne.png',
+		'badge'      => false,
 	) );
 }
 
