@@ -17,6 +17,7 @@
  *   /christmas-boxers-packs/  paketi bokseric z bozicnim znizanjem (9. 12. 2026)
  *   /christmas-sets/          kompleti majice + bokserice z bozicnim znizanjem (9. 12. 2026)
  *   /new-year-top9/, /new-year-all/  novoletni kopiji /christmas-top9/ in /christmas/ (21. 12. 2026)
+ *   /new-year-boxers/         paketi bokseric z novoletnim znizanjem 20 % (23. 12. 2026)
  *
  * Po vzoru fitocanin.com/pages/black-friday-2026: temen hero, tekoci trak, kartice
  * z redno ceno, BF popustom in koncno ceno. Cen NE spreminjamo — stran prikaze
@@ -64,6 +65,8 @@ function noriks_bf_strani() {
         'new-year-shirts'   => array( 'naslov' => 'Újévi kiárusítás Shirts', 'tip' => 'majice', 'slog' => 'zvezde', 'dogodek' => 'ny', 'popust' => 50, 'popust_kosi' => array( 3 => 56, 6 => 62, 9 => 65, 12 => 67, 15 => 70 ) ),
         'new-year-tees'     => array( 'naslov' => 'Újévi kiárusítás Tees', 'tip' => 'enojne', 'slog' => 'zvezde', 'dogodek' => 'ny', 'kos' => 1790 ),
         'new-year-sets'     => array( 'naslov' => 'Újévi kiárusítás Sets', 'tip' => 'kompleti', 'slog' => 'zvezde', 'dogodek' => 'ny', 'popust' => 50 ),
+        // 23. 12. 2026 (Dejan): novoletna stran paketov bokseric, le malo znizana (20 % namesto bozicnih 35 %) [novoletna-bokserice 2026-12-23]
+        'new-year-boxers'   => array( 'naslov' => 'Újévi kiárusítás Boxers', 'tip' => 'bokserice-paketi', 'slog' => 'zvezde', 'dogodek' => 'ny', 'popust' => 20 ),
         // 21. 12. 2026 (Dejan): novoletni kopiji strani /christmas-top9/ in /christmas/ — isti izdelki, vrstni red, cene in kartice kot na bozicnih; novoleten videz, besedila brez daril in bozica [novoletna-top9-all 2026-12-21]
         'new-year-top9'     => array( 'naslov' => 'Újévi kiárusítás Top 9', 'tip' => 'top9', 'slog' => 'zvezde', 'dogodek' => 'ny' ),
         'new-year-all'      => array( 'naslov' => 'Újévi kiárusítás', 'tip' => 'vse', 'slog' => 'zvezde', 'dogodek' => 'ny' ),
@@ -172,6 +175,7 @@ function noriks_bf_novoleto() {
         'sek_b'      => 'AZ ÚJ ÉVRE',
         'sub_maj'    => 'Pólócsomagok újévi áron – válasszon méretet és rendeljen.',
         'sub_kom'    => 'Pólók és boxeralsók együtt újévi áron – válasszon méreteket és rendeljen.',
+        'sub_box'    => 'Boxeralsó-csomagok újévi áron – válasszon méretet és rendeljen.',   // stran new-year-boxers [novoletna-bokserice 2026-12-23]
         'sub_kos'    => 'Minden póló darabja {C} – a színeket és a méreteket szabadon kombinálhatja.',
     );
 }
